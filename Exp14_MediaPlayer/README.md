@@ -96,101 +96,42 @@ public class Task10 extends Application {
 
 ## Output
 
-### Test Case 1: Startup load of bundled sample audio
+### Output 1
 
-- **Input:** Launch inside `Exp14_MediaPlayer` with `media/sample_tone.wav`
-- **Expected Output:** `Status: Ready (sample_tone.wav)`
-- **Actual Output:** `Status: Ready (sample_tone.wav)`
-- **Status:** PASS
+![Output 1](output/1.png)
 
-![Test Case 1](output/tc01.png)
+### Output 2
 
-### Test Case 2: Start playback with Play button
+![Output 2](output/2.png)
 
-- **Input:** Action: Click `Play`
-- **Expected Output:** `Status: Playing`
-- **Actual Output:** `Status: Playing`
-- **Status:** PASS
+### Output 3
 
-![Test Case 2](output/tc02.png)
+![Output 3](output/3.png)
 
-### Test Case 3: Playback progression and seek slider advance
+### Output 4
 
-- **Input:** Wait 1.0s during playback
-- **Expected Output:** `Status: Playing (slider advances)`
-- **Actual Output:** `Status: Playing`
-- **Status:** PASS
+![Output 4](output/4.png)
 
-![Test Case 3](output/tc03.png)
+### Output 5
 
-### Test Case 4: Pause active playback
+![Output 5](output/5.png)
 
-- **Input:** Action: Click `Pause`
-- **Expected Output:** `Status: Paused`
-- **Actual Output:** `Status: Paused`
-- **Status:** PASS
+### Output 6
 
-![Test Case 4](output/tc04.png)
+![Output 6](output/6.png)
 
-### Test Case 5: Resume playback from paused state
+### Output 7
 
-- **Input:** Action: Click `Play`
-- **Expected Output:** `Status: Playing`
-- **Actual Output:** `Status: Playing`
-- **Status:** PASS
+![Output 7](output/7.png)
 
-![Test Case 5](output/tc05.png)
+### Output 8
 
-### Test Case 6: Pause when already paused (idempotent guard)
+![Output 8](output/8.png)
 
-- **Input:** Action: Click `Pause` while paused
-- **Expected Output:** `Status: Paused`
-- **Actual Output:** `Status: Paused`
-- **Status:** PASS
+### Output 9
 
-![Test Case 6](output/tc06.png)
+![Output 9](output/9.png)
 
-### Test Case 7: Stop playback
+### Output 10
 
-- **Input:** Action: Click `Stop`
-- **Expected Output:** `Status: Stopped`
-- **Actual Output:** `Status: Stopped`
-- **Status:** PASS
-
-![Test Case 7](output/tc07.png)
-
-### Test Case 8: Replay after Stop
-
-- **Input:** Action: Click `Play` after Stop
-- **Expected Output:** `Status: Playing`
-- **Actual Output:** `Status: Playing`
-- **Status:** PASS
-
-![Test Case 8](output/tc08.png)
-
-### Test Case 9: End-of-media completion at track end
-
-- **Input:** Wait for 3.0s audio track to finish
-- **Expected Output:** `Status: Completed`
-- **Actual Output:** `Status: Completed`
-- **Status:** PASS
-
-![Test Case 9](output/tc09.png)
-
-### Test Case 10: Launch without default relative audio file
-
-- **Input:** Launch from directory lacking `media/sample_tone.wav`
-- **Expected Output:** `Status: No file loaded`
-- **Actual Output:** `Status: No file loaded`
-- **Status:** PASS
-
-![Test Case 10](output/tc10.png)
-
-## How to Run
-
-- Maven / Eclipse m2e: Import via **File -> Import -> Maven -> Existing Maven Projects** (`pom.xml` provides JavaFX 21.0.5).
-- If running the main class directly in Eclipse instead of `mvn javafx:run`, add `--module-path /path/to/javafx/lib --add-modules javafx.controls,javafx.media` to VM arguments.
-
-```bash
-mvn compile javafx:run
-```
+![Output 10](output/10.png)

@@ -40,149 +40,42 @@ public class exp7 {
 
 ## Output
 
-### Test Case 1: Normal exact integer division (20 / 4)
+### Output 1
 
-- **Input:** `20 4`
-- **Expected Output:** Quotient = 5, Program execution completed
-- **Status:** PASS
+![Output 1](output/1.png)
 
-**Actual Output:**
-```text
-Veerla Nikhil Siddharth
-2117250020503
-Enter two numbers: Quotient = 5
-Program execution completed
-```
+### Output 2
 
-### Test Case 2: Integer truncation division (7 / 2)
+![Output 2](output/2.png)
 
-- **Input:** `7 2`
-- **Expected Output:** Quotient = 3, Program execution completed
-- **Status:** PASS
+### Output 3
 
-**Actual Output:**
-```text
-Veerla Nikhil Siddharth
-2117250020503
-Enter two numbers: Quotient = 3
-Program execution completed
-```
+![Output 3](output/3.png)
 
-### Test Case 3: Zero numerator boundary (0 / 5)
+### Output 4
 
-- **Input:** `0 5`
-- **Expected Output:** Quotient = 0, Program execution completed
-- **Status:** PASS
+![Output 4](output/4.png)
 
-**Actual Output:**
-```text
-Veerla Nikhil Siddharth
-2117250020503
-Enter two numbers: Quotient = 0
-Program execution completed
-```
+### Output 5
 
-### Test Case 4: Negative numerator (-20 / 4)
+![Output 5](output/5.png)
 
-- **Input:** `-20 4`
-- **Expected Output:** Quotient = -5, Program execution completed
-- **Status:** PASS
+### Output 6
 
-**Actual Output:**
-```text
-Veerla Nikhil Siddharth
-2117250020503
-Enter two numbers: Quotient = -5
-Program execution completed
-```
+![Output 6](output/6.png)
 
-### Test Case 5: Negative denominator (20 / -4)
+### Output 7
 
-- **Input:** `20 -4`
-- **Expected Output:** Quotient = -5, Program execution completed
-- **Status:** PASS
+![Output 7](output/7.png)
 
-**Actual Output:**
-```text
-Veerla Nikhil Siddharth
-2117250020503
-Enter two numbers: Quotient = -5
-Program execution completed
-```
+### Output 8
 
-### Test Case 6: Both operands negative (-20 / -4)
+![Output 8](output/8.png)
 
-- **Input:** `-20 -4`
-- **Expected Output:** Quotient = 5, Program execution completed
-- **Status:** PASS
+### Output 9
 
-**Actual Output:**
-```text
-Veerla Nikhil Siddharth
-2117250020503
-Enter two numbers: Quotient = 5
-Program execution completed
-```
+![Output 9](output/9.png)
 
-### Test Case 7: Divide by zero (10 / 0)
+### Output 10
 
-- **Input:** `10 0`
-- **Expected Output:** Cannot divide by zero, Program execution completed
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Veerla Nikhil Siddharth
-2117250020503
-Enter two numbers: Cannot divide by zero
-Program execution completed
-```
-
-### Test Case 8: Zero divided by zero (0 / 0)
-
-- **Input:** `0 0`
-- **Expected Output:** Cannot divide by zero, Program execution completed
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Veerla Nikhil Siddharth
-2117250020503
-Enter two numbers: Cannot divide by zero
-Program execution completed
-```
-
-### Test Case 9: Non-numeric first operand (abc 4)
-
-- **Input:** `abc 4`
-- **Expected Output:** Invalid Input, Program execution completed
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Veerla Nikhil Siddharth
-2117250020503
-Enter two numbers: Invalid Input
-Program execution completed
-```
-
-### Test Case 10: Non-numeric second operand (10 xyz)
-
-- **Input:** `10 xyz`
-- **Expected Output:** Invalid Input, Program execution completed
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Veerla Nikhil Siddharth
-2117250020503
-Enter two numbers: Invalid Input
-Program execution completed
-```
-
-## How to Run
-
-```bash
-javac -d bin src/record/exp7.java
-java -cp bin record.exp7
-```
+![Output 10](output/10.png)

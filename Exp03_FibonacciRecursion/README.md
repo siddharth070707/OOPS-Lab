@@ -63,191 +63,42 @@ public class fibo {
 
 ## Output
 
-### Test Case 1: Fibonacci series (n=7)
+### Output 1
 
-- **Input:** `1 | 7`
-- **Expected Output:** Fibonacci sequence: 0 1 1 2 3 5 8
-- **Status:** PASS
+![Output 1](output/1.png)
 
-**Actual Output:**
-```text
-1. Fibonacci series
-2. Fibonacci term
-3. Number of calls
-Enter your choice: Enter n: Fibonacci sequence: 0 1 1 2 3 5 8 
-====================================
-Name : Veerla Nikhil Siddharth
-Reg no: 2117250020503
-====================================
-```
+### Output 2
 
-### Test Case 2: Series boundary (n=1)
+![Output 2](output/2.png)
 
-- **Input:** `1 | 1`
-- **Expected Output:** Fibonacci sequence: 0
-- **Status:** PASS
+### Output 3
 
-**Actual Output:**
-```text
-1. Fibonacci series
-2. Fibonacci term
-3. Number of calls
-Enter your choice: Enter n: Fibonacci sequence: 0 
-====================================
-Name : Veerla Nikhil Siddharth
-Reg no: 2117250020503
-====================================
-```
+![Output 3](output/3.png)
 
-### Test Case 3: Series boundary (n=2)
+### Output 4
 
-- **Input:** `1 | 2`
-- **Expected Output:** Fibonacci sequence: 0 1
-- **Status:** PASS
+![Output 4](output/4.png)
 
-**Actual Output:**
-```text
-1. Fibonacci series
-2. Fibonacci term
-3. Number of calls
-Enter your choice: Enter n: Fibonacci sequence: 0 1 
-====================================
-Name : Veerla Nikhil Siddharth
-Reg no: 2117250020503
-====================================
-```
+### Output 5
 
-### Test Case 4: Fibonacci term (n=6)
+![Output 5](output/5.png)
 
-- **Input:** `2 | 6`
-- **Expected Output:** Fibonacci value = 8
-- **Status:** PASS
+### Output 6
 
-**Actual Output:**
-```text
-1. Fibonacci series
-2. Fibonacci term
-3. Number of calls
-Enter your choice: Enter n: Fibonacci value = 8
+![Output 6](output/6.png)
 
-====================================
-Name : Veerla Nikhil Siddharth
-Reg no: 2117250020503
-====================================
-```
+### Output 7
 
-### Test Case 5: Term boundary (n=1)
+![Output 7](output/7.png)
 
-- **Input:** `2 | 1`
-- **Expected Output:** Fibonacci value = 1
-- **Status:** PASS
+### Output 8
 
-**Actual Output:**
-```text
-1. Fibonacci series
-2. Fibonacci term
-3. Number of calls
-Enter your choice: Enter n: Fibonacci value = 1
+![Output 8](output/8.png)
 
-====================================
-Name : Veerla Nikhil Siddharth
-Reg no: 2117250020503
-====================================
-```
+### Output 9
 
-### Test Case 6: Term larger input (n=10)
+![Output 9](output/9.png)
 
-- **Input:** `2 | 10`
-- **Expected Output:** Fibonacci value = 55
-- **Status:** PASS
+### Output 10
 
-**Actual Output:**
-```text
-1. Fibonacci series
-2. Fibonacci term
-3. Number of calls
-Enter your choice: Enter n: Fibonacci value = 55
-
-====================================
-Name : Veerla Nikhil Siddharth
-Reg no: 2117250020503
-====================================
-```
-
-### Test Case 7: Recursive call count (n=5)
-
-- **Input:** `3 | 5`
-- **Expected Output:** Function Calls = 15
-- **Status:** PASS
-
-**Actual Output:**
-```text
-1. Fibonacci series
-2. Fibonacci term
-3. Number of calls
-Enter your choice: Enter n: Function Calls = 15
-
-====================================
-Name : Veerla Nikhil Siddharth
-Reg no: 2117250020503
-====================================
-```
-
-### Test Case 8: Recursive call count boundary (n=1)
-
-- **Input:** `3 | 1`
-- **Expected Output:** Function Calls = 1
-- **Status:** PASS
-
-**Actual Output:**
-```text
-1. Fibonacci series
-2. Fibonacci term
-3. Number of calls
-Enter your choice: Enter n: Function Calls = 1
-
-====================================
-Name : Veerla Nikhil Siddharth
-Reg no: 2117250020503
-====================================
-```
-
-### Test Case 9: Invalid zero input (n=0)
-
-- **Input:** `1 | 0`
-- **Expected Output:** Invalid input
-- **Status:** PASS
-
-**Actual Output:**
-```text
-1. Fibonacci series
-2. Fibonacci term
-3. Number of calls
-Enter your choice: Enter n: Invalid input
-```
-
-### Test Case 10: Invalid menu choice (5)
-
-- **Input:** `5 | 4`
-- **Expected Output:** Invalid choice
-- **Status:** PASS
-
-**Actual Output:**
-```text
-1. Fibonacci series
-2. Fibonacci term
-3. Number of calls
-Enter your choice: Enter n: Invalid choice
-
-====================================
-Name : Veerla Nikhil Siddharth
-Reg no: 2117250020503
-====================================
-```
-
-## How to Run
-
-```bash
-javac -d bin src/three/fibo.java
-java -cp bin three.fibo
-```
+![Output 10](output/10.png)

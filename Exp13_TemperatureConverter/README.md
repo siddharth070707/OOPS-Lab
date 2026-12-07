@@ -53,99 +53,42 @@ public class Task1 {
 
 ## Output
 
-### Test Case 1: Freezing point Celsius to Fahrenheit
+### Output 1
 
-- **Input:** Input: `0` | Action: Click `C to F`
-- **Expected Output:** `Result: 32.0 °F`
-- **Actual Output:** `Result: 32.0 °F`
-- **Status:** PASS
+![Output 1](output/1.png)
 
-![Test Case 1](output/tc01.png)
+### Output 2
 
-### Test Case 2: Boiling point Celsius to Fahrenheit
+![Output 2](output/2.png)
 
-- **Input:** Input: `100` | Action: Click `C to F`
-- **Expected Output:** `Result: 212.0 °F`
-- **Actual Output:** `Result: 212.0 °F`
-- **Status:** PASS
+### Output 3
 
-![Test Case 2](output/tc02.png)
+![Output 3](output/3.png)
 
-### Test Case 3: Negative crossover temperature (-40 C to F)
+### Output 4
 
-- **Input:** Input: `-40` | Action: Click `C to F`
-- **Expected Output:** `Result: -40.0 °F`
-- **Actual Output:** `Result: -40.0 °F`
-- **Status:** PASS
+![Output 4](output/4.png)
 
-![Test Case 3](output/tc03.png)
+### Output 5
 
-### Test Case 4: Decimal Celsius to Fahrenheit
+![Output 5](output/5.png)
 
-- **Input:** Input: `37.5` | Action: Click `C to F`
-- **Expected Output:** `Result: 99.5 °F`
-- **Actual Output:** `Result: 99.5 °F`
-- **Status:** PASS
+### Output 6
 
-![Test Case 4](output/tc04.png)
+![Output 6](output/6.png)
 
-### Test Case 5: Freezing point Fahrenheit to Celsius
+### Output 7
 
-- **Input:** Input: `32` | Action: Click `F to C`
-- **Expected Output:** `Result: 0.0 °C`
-- **Actual Output:** `Result: 0.0 °C`
-- **Status:** PASS
+![Output 7](output/7.png)
 
-![Test Case 5](output/tc05.png)
+### Output 8
 
-### Test Case 6: Boiling point Fahrenheit to Celsius
+![Output 8](output/8.png)
 
-- **Input:** Input: `212` | Action: Click `F to C`
-- **Expected Output:** `Result: 100.0 °C`
-- **Actual Output:** `Result: 100.0 °C`
-- **Status:** PASS
+### Output 9
 
-![Test Case 6](output/tc06.png)
+![Output 9](output/9.png)
 
-### Test Case 7: Decimal Fahrenheit to Celsius
+### Output 10
 
-- **Input:** Input: `98.6` | Action: Click `F to C`
-- **Expected Output:** `Result: 37.0 °C`
-- **Actual Output:** `Result: 37.0 °C`
-- **Status:** PASS
-
-![Test Case 7](output/tc07.png)
-
-### Test Case 8: Empty input validation
-
-- **Input:** Input: `<empty>` | Action: Click `C to F`
-- **Expected Output:** `Please enter a temperature value.`
-- **Actual Output:** `Please enter a temperature value.`
-- **Status:** PASS
-
-![Test Case 8](output/tc08.png)
-
-### Test Case 9: Non-numeric invalid input
-
-- **Input:** Input: `abc` | Action: Click `F to C`
-- **Expected Output:** `Invalid input! Please enter a numeric value.`
-- **Actual Output:** `Invalid input! Please enter a numeric value.`
-- **Status:** PASS
-
-![Test Case 9](output/tc09.png)
-
-### Test Case 10: Clear button reset after conversion
-
-- **Input:** Input: `100` -> `C to F` -> Click `Clear`
-- **Expected Output:** `Result:`
-- **Actual Output:** `Result:`
-- **Status:** PASS
-
-![Test Case 10](output/tc10.png)
-
-## How to Run
-
-```bash
-javac -d bin src/Task1.java
-java -cp bin Task1
-```
+![Output 10](output/10.png)

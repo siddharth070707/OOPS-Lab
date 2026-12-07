@@ -96,218 +96,42 @@ public class main_6 {
 
 ## Output
 
-### Test Case 1: Check initial balance and exit
+### Output 1
 
-- **Input:** `1000 | 3 | 4`
-- **Expected Output:** Balance = 1000
-- **Status:** PASS
+![Output 1](output/1.png)
 
-**Actual Output:**
-```text
-Enter initial balance: 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Balance = 1000
+### Output 2
 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Exiting
-==============================
-NAME: VEERLA NIKHIL SIDDHARTH
-REG NO: 2117250020503
-==============================
-```
+![Output 2](output/2.png)
 
-### Test Case 2: Zero initial balance boundary
+### Output 3
 
-- **Input:** `0 | 3 | 4`
-- **Expected Output:** Balance = 0
-- **Status:** PASS
+![Output 3](output/3.png)
 
-**Actual Output:**
-```text
-Enter initial balance: 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Balance = 0
+### Output 4
 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Exiting
-==============================
-NAME: VEERLA NIKHIL SIDDHARTH
-REG NO: 2117250020503
-==============================
-```
+![Output 4](output/4.png)
 
-### Test Case 3: Valid deposit transaction
+### Output 5
 
-- **Input:** `1000 | 1 | 500 | 4`
-- **Expected Output:** Deposit successful, Balance = 1500
-- **Status:** PASS
+![Output 5](output/5.png)
 
-**Actual Output:**
-```text
-Enter initial balance: 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Enter amount: Deposit successful, Balance = 1500
+### Output 6
 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Exiting
-==============================
-NAME: VEERLA NIKHIL SIDDHARTH
-REG NO: 2117250020503
-==============================
-```
+![Output 6](output/6.png)
 
-### Test Case 4: Decimal deposit and withdrawal
+### Output 7
 
-- **Input:** `100.50 | 1 | 25.25 | 2 | 50.75 | 4`
-- **Expected Output:** Deposit to 125.75, withdraw to 75
-- **Status:** PASS
+![Output 7](output/7.png)
 
-**Actual Output:**
-```text
-Enter initial balance: 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Enter amount: Deposit successful, Balance = 125.75
+### Output 8
 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Enter amount: Withdrawal successful, Balance = 75
+![Output 8](output/8.png)
 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Exiting
-==============================
-NAME: VEERLA NIKHIL SIDDHARTH
-REG NO: 2117250020503
-==============================
-```
+### Output 9
 
-### Test Case 5: Invalid negative deposit
+![Output 9](output/9.png)
 
-- **Input:** `1000 | 1 | -100 | 4`
-- **Expected Output:** Invalid deposit amount
-- **Status:** PASS
+### Output 10
 
-**Actual Output:**
-```text
-Enter initial balance: 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Enter amount: Invalid deposit amount
-
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Exiting
-==============================
-NAME: VEERLA NIKHIL SIDDHARTH
-REG NO: 2117250020503
-==============================
-```
-
-### Test Case 6: Invalid zero deposit boundary
-
-- **Input:** `1000 | 1 | 0 | 4`
-- **Expected Output:** Invalid deposit amount
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Enter initial balance: 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Enter amount: Invalid deposit amount
-
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Exiting
-==============================
-NAME: VEERLA NIKHIL SIDDHARTH
-REG NO: 2117250020503
-==============================
-```
-
-### Test Case 7: Valid partial withdrawal
-
-- **Input:** `1000 | 2 | 400 | 4`
-- **Expected Output:** Withdrawal successful, Balance = 600
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Enter initial balance: 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Enter amount: Withdrawal successful, Balance = 600
-
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Exiting
-==============================
-NAME: VEERLA NIKHIL SIDDHARTH
-REG NO: 2117250020503
-==============================
-```
-
-### Test Case 8: Exact full-balance withdrawal boundary
-
-- **Input:** `500 | 2 | 500 | 3 | 4`
-- **Expected Output:** Withdrawal successful, Balance = 0
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Enter initial balance: 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Enter amount: Withdrawal successful, Balance = 0
-
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Balance = 0
-
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Exiting
-==============================
-NAME: VEERLA NIKHIL SIDDHARTH
-REG NO: 2117250020503
-==============================
-```
-
-### Test Case 9: Overdraft withdrawal rejection
-
-- **Input:** `500 | 2 | 800 | 4`
-- **Expected Output:** Insufficient balance
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Enter initial balance: 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Enter amount: Insufficient balance
-
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Exiting
-==============================
-NAME: VEERLA NIKHIL SIDDHARTH
-REG NO: 2117250020503
-==============================
-```
-
-### Test Case 10: Negative withdrawal and invalid menu choice
-
-- **Input:** `500 | 2 | -50 | 9 | 4`
-- **Expected Output:** Invalid withdrawal amount and Invalid choice
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Enter initial balance: 
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Enter amount: Invalid withdrawal amount
-
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Invalid choice
-
-1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Exiting
-==============================
-NAME: VEERLA NIKHIL SIDDHARTH
-REG NO: 2117250020503
-==============================
-```
-
-## How to Run
-
-```bash
-javac -d bin src/main_progs/main_6.java
-java -cp bin main_progs.main_6
-```
+![Output 10](output/10.png)

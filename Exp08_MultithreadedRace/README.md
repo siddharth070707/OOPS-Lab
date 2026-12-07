@@ -113,379 +113,42 @@ public class VeerlaNikhilSiddharth {
 
 ## Output
 
-### Test Case 1: Both start simultaneously, A faster (10ms vs 40ms)
+### Output 1
 
-- **Input:** `Both | 10 | 40`
-- **Expected Output:** Runner A Wins the Race!
-- **Status:** PASS
+![Output 1](output/1.png)
 
-**Actual Output:**
-```text
-Enter which runner starts first (A / B / Both): Enter Thread.sleep delay of Runner A (ms): Enter Thread.sleep delay of Runner B (ms): Runner B : 1
-Runner A : 1
-Runner A : 2
-Runner A : 3
-Runner A : 4
-Runner B : 2
-Runner A : 5
-Runner A : 6
-Runner A : 7
-Runner A : 8
-Runner B : 3
-Runner A : 9
-Runner A : 10
-Runner A Finished!
-Runner A Wins the Race!
-Runner B : 4
-Runner B : 5
-Runner B : 6
-Runner B : 7
-Runner B : 8
-Runner B : 9
-Runner B : 10
-Runner B Finished!
---- Race Ended ---
+### Output 2
 
-Name : Veerla Nikhil Siddharth
-Reg No : 2117250020503
-```
+![Output 2](output/2.png)
 
-### Test Case 2: Both start simultaneously, B faster (40ms vs 10ms)
+### Output 3
 
-- **Input:** `Both | 40 | 10`
-- **Expected Output:** Runner B Wins the Race!
-- **Status:** PASS
+![Output 3](output/3.png)
 
-**Actual Output:**
-```text
-Enter which runner starts first (A / B / Both): Enter Thread.sleep delay of Runner A (ms): Enter Thread.sleep delay of Runner B (ms): Runner A : 1
-Runner B : 1
-Runner B : 2
-Runner B : 3
-Runner B : 4
-Runner A : 2
-Runner B : 5
-Runner B : 6
-Runner B : 7
-Runner B : 8
-Runner A : 3
-Runner B : 9
-Runner B : 10
-Runner B Finished!
-Runner B Wins the Race!
-Runner A : 4
-Runner A : 5
-Runner A : 6
-Runner A : 7
-Runner A : 8
-Runner A : 9
-Runner A : 10
-Runner A Finished!
---- Race Ended ---
+### Output 4
 
-Name : Veerla Nikhil Siddharth
-Reg No : 2117250020503
-```
+![Output 4](output/4.png)
 
-### Test Case 3: Runner A starts first with equal delay (20ms, 20ms)
+### Output 5
 
-- **Input:** `A | 20 | 20`
-- **Expected Output:** Runner A Wins the Race!
-- **Status:** PASS
+![Output 5](output/5.png)
 
-**Actual Output:**
-```text
-Enter which runner starts first (A / B / Both): Enter Thread.sleep delay of Runner A (ms): Enter Thread.sleep delay of Runner B (ms): Runner A : 1
-Runner A : 2
-Runner A : 3
-Runner B : 1
-Runner A : 4
-Runner B : 2
-Runner A : 5
-Runner B : 3
-Runner A : 6
-Runner B : 4
-Runner A : 7
-Runner B : 5
-Runner A : 8
-Runner B : 6
-Runner A : 9
-Runner B : 7
-Runner A : 10
-Runner B : 8
-Runner A Finished!
-Runner A Wins the Race!
-Runner B : 9
-Runner B : 10
-Runner B Finished!
---- Race Ended ---
+### Output 6
 
-Name : Veerla Nikhil Siddharth
-Reg No : 2117250020503
-```
+![Output 6](output/6.png)
 
-### Test Case 4: Runner B starts first with equal delay (20ms, 20ms)
+### Output 7
 
-- **Input:** `B | 20 | 20`
-- **Expected Output:** Runner B Wins the Race!
-- **Status:** PASS
+![Output 7](output/7.png)
 
-**Actual Output:**
-```text
-Enter which runner starts first (A / B / Both): Enter Thread.sleep delay of Runner A (ms): Enter Thread.sleep delay of Runner B (ms): Runner B : 1
-Runner B : 2
-Runner B : 3
-Runner A : 1
-Runner B : 4
-Runner A : 2
-Runner B : 5
-Runner A : 3
-Runner B : 6
-Runner A : 4
-Runner B : 7
-Runner A : 5
-Runner B : 8
-Runner A : 6
-Runner B : 9
-Runner A : 7
-Runner B : 10
-Runner B Finished!
-Runner B Wins the Race!
-Runner A : 8
-Runner A : 9
-Runner A : 10
-Runner A Finished!
---- Race Ended ---
+### Output 8
 
-Name : Veerla Nikhil Siddharth
-Reg No : 2117250020503
-```
+![Output 8](output/8.png)
 
-### Test Case 5: Runner A starts first, B much faster (40ms vs 5ms)
+### Output 9
 
-- **Input:** `A | 40 | 5`
-- **Expected Output:** Runner B overtakes and wins
-- **Status:** PASS
+![Output 9](output/9.png)
 
-**Actual Output:**
-```text
-Enter which runner starts first (A / B / Both): Enter Thread.sleep delay of Runner A (ms): Enter Thread.sleep delay of Runner B (ms): Runner A : 1
-Runner A : 2
-Runner B : 1
-Runner B : 2
-Runner B : 3
-Runner B : 4
-Runner B : 5
-Runner B : 6
-Runner B : 7
-Runner B : 8
-Runner A : 3
-Runner B : 9
-Runner B : 10
-Runner B Finished!
-Runner B Wins the Race!
-Runner A : 4
-Runner A : 5
-Runner A : 6
-Runner A : 7
-Runner A : 8
-Runner A : 9
-Runner A : 10
-Runner A Finished!
---- Race Ended ---
+### Output 10
 
-Name : Veerla Nikhil Siddharth
-Reg No : 2117250020503
-```
-
-### Test Case 6: Runner B starts first, A much faster (5ms vs 40ms)
-
-- **Input:** `B | 5 | 40`
-- **Expected Output:** Runner A overtakes and wins
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Enter which runner starts first (A / B / Both): Enter Thread.sleep delay of Runner A (ms): Enter Thread.sleep delay of Runner B (ms): Runner B : 1
-Runner B : 2
-Runner A : 1
-Runner A : 2
-Runner A : 3
-Runner A : 4
-Runner A : 5
-Runner A : 6
-Runner A : 7
-Runner B : 3
-Runner A : 8
-Runner A : 9
-Runner A : 10
-Runner A Finished!
-Runner A Wins the Race!
-Runner B : 4
-Runner B : 5
-Runner B : 6
-Runner B : 7
-Runner B : 8
-Runner B : 9
-Runner B : 10
-Runner B Finished!
---- Race Ended ---
-
-Name : Veerla Nikhil Siddharth
-Reg No : 2117250020503
-```
-
-### Test Case 7: Zero sleep delay boundary (0ms, 0ms)
-
-- **Input:** `Both | 0 | 0`
-- **Expected Output:** Both finish 1..10; exactly one winner
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Enter which runner starts first (A / B / Both): Enter Thread.sleep delay of Runner A (ms): Enter Thread.sleep delay of Runner B (ms): Runner A : 1
-Runner B : 1
-Runner A : 2
-Runner B : 2
-Runner A : 3
-Runner B : 3
-Runner A : 4
-Runner B : 4
-Runner A : 5
-Runner B : 5
-Runner B : 6
-Runner B : 7
-Runner A : 6
-Runner A : 7
-Runner B : 8
-Runner B : 9
-Runner A : 8
-Runner B : 10
-Runner A : 9
-Runner A : 10
-Runner B Finished!
-Runner B Wins the Race!
-Runner A Finished!
---- Race Ended ---
-
-Name : Veerla Nikhil Siddharth
-Reg No : 2117250020503
-```
-
-### Test Case 8: Case-insensitive input (both)
-
-- **Input:** `both | 15 | 25`
-- **Expected Output:** Simultaneous start; Race Ended
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Enter which runner starts first (A / B / Both): Enter Thread.sleep delay of Runner A (ms): Enter Thread.sleep delay of Runner B (ms): Runner B : 1
-Runner A : 1
-Runner A : 2
-Runner B : 2
-Runner A : 3
-Runner A : 4
-Runner B : 3
-Runner A : 5
-Runner B : 4
-Runner A : 6
-Runner A : 7
-Runner B : 5
-Runner A : 8
-Runner A : 9
-Runner B : 6
-Runner A : 10
-Runner A Finished!
-Runner A Wins the Race!
-Runner B : 7
-Runner B : 8
-Runner B : 9
-Runner B : 10
-Runner B Finished!
---- Race Ended ---
-
-Name : Veerla Nikhil Siddharth
-Reg No : 2117250020503
-```
-
-### Test Case 9: Case-insensitive input (a)
-
-- **Input:** `a | 10 | 20`
-- **Expected Output:** Runner A starts first and wins
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Enter which runner starts first (A / B / Both): Enter Thread.sleep delay of Runner A (ms): Enter Thread.sleep delay of Runner B (ms): Runner A : 1
-Runner A : 2
-Runner A : 3
-Runner A : 4
-Runner A : 5
-Runner B : 1
-Runner A : 6
-Runner A : 7
-Runner B : 2
-Runner A : 8
-Runner A : 9
-Runner B : 3
-Runner A : 10
-Runner A Finished!
-Runner A Wins the Race!
-Runner B : 4
-Runner B : 5
-Runner B : 6
-Runner B : 7
-Runner B : 8
-Runner B : 9
-Runner B : 10
-Runner B Finished!
---- Race Ended ---
-
-Name : Veerla Nikhil Siddharth
-Reg No : 2117250020503
-```
-
-### Test Case 10: Other mode input defaults to latch (X)
-
-- **Input:** `X | 15 | 25`
-- **Expected Output:** Both start via CountDownLatch; Race Ended
-- **Status:** PASS
-
-**Actual Output:**
-```text
-Enter which runner starts first (A / B / Both): Enter Thread.sleep delay of Runner A (ms): Enter Thread.sleep delay of Runner B (ms): Runner A : 1
-Runner B : 1
-Runner A : 2
-Runner B : 2
-Runner A : 3
-Runner A : 4
-Runner B : 3
-Runner A : 5
-Runner B : 4
-Runner A : 6
-Runner A : 7
-Runner B : 5
-Runner A : 8
-Runner A : 9
-Runner B : 6
-Runner A : 10
-Runner A Finished!
-Runner A Wins the Race!
-Runner B : 7
-Runner B : 8
-Runner B : 9
-Runner B : 10
-Runner B Finished!
---- Race Ended ---
-
-Name : Veerla Nikhil Siddharth
-Reg No : 2117250020503
-```
-
-## How to Run
-
-```bash
-javac -d bin src/record/VeerlaNikhilSiddharth.java
-java -cp bin record.VeerlaNikhilSiddharth
-```
+![Output 10](output/10.png)

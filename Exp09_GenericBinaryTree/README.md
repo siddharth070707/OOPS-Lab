@@ -135,207 +135,42 @@ public class VeerlaNikhilSiddharth {
 
 ## Output
 
-### Test Case 1: Built-in Integer Binary Tree (1..7)
+### Output 1
 
-- **Input:** `1`
-- **Expected Output:** Preorder: 1 2 4 5 3 6 7; Inorder: 4 2 5 1 6 3 7; Postorder: 4 5 2 6 7 3 1; BFS: 1 2 3 4 5 6 7
-- **Status:** PASS
+![Output 1](output/1.png)
 
-**Actual Output:**
-```text
-1. Integer Binary Tree (1..7)
-2. Custom Level-Order String Tree (use 'null' for empty child)
-3. Empty Tree
-Enter choice: Preorder   : 1 2 4 5 3 6 7 
-Inorder    : 4 2 5 1 6 3 7 
-Postorder  : 4 5 2 6 7 3 1 
-Level Order: 1 2 3 4 5 6 7 
--------------------
-Name: Veerla Nikhil Siddharth
-Reg no: 2117250020503
--------------------
-```
+### Output 2
 
-### Test Case 2: Custom String Binary Tree (A B C D E null F)
+![Output 2](output/2.png)
 
-- **Input:** `2 | A B C D E null F`
-- **Expected Output:** Preorder: A B D E C F; Inorder: D B E A C F; Postorder: D E B F C A; BFS: A B C D E F
-- **Status:** PASS
+### Output 3
 
-**Actual Output:**
-```text
-1. Integer Binary Tree (1..7)
-2. Custom Level-Order String Tree (use 'null' for empty child)
-3. Empty Tree
-Enter choice: Enter space-separated nodes: Preorder   : A B D E C F 
-Inorder    : D B E A C F 
-Postorder  : D E B F C A 
-Level Order: A B C D E F 
--------------------
-Name: Veerla Nikhil Siddharth
-Reg no: 2117250020503
--------------------
-```
+![Output 3](output/3.png)
 
-### Test Case 3: Complete String Tree (P Q R S T U V)
+### Output 4
 
-- **Input:** `2 | P Q R S T U V`
-- **Expected Output:** All 4 traversals of 7-node String tree
-- **Status:** PASS
+![Output 4](output/4.png)
 
-**Actual Output:**
-```text
-1. Integer Binary Tree (1..7)
-2. Custom Level-Order String Tree (use 'null' for empty child)
-3. Empty Tree
-Enter choice: Enter space-separated nodes: Preorder   : P Q S T R U V 
-Inorder    : S Q T P U R V 
-Postorder  : S T Q U V R P 
-Level Order: P Q R S T U V 
--------------------
-Name: Veerla Nikhil Siddharth
-Reg no: 2117250020503
--------------------
-```
+### Output 5
 
-### Test Case 4: Left-skewed tree (10 20 null 30)
+![Output 5](output/5.png)
 
-- **Input:** `2 | 10 20 null 30`
-- **Expected Output:** Preorder: 10 20 30; Inorder: 30 20 10; Postorder: 30 20 10; BFS: 10 20 30
-- **Status:** PASS
+### Output 6
 
-**Actual Output:**
-```text
-1. Integer Binary Tree (1..7)
-2. Custom Level-Order String Tree (use 'null' for empty child)
-3. Empty Tree
-Enter choice: Enter space-separated nodes: Preorder   : 10 20 30 
-Inorder    : 30 20 10 
-Postorder  : 30 20 10 
-Level Order: 10 20 30 
--------------------
-Name: Veerla Nikhil Siddharth
-Reg no: 2117250020503
--------------------
-```
+![Output 6](output/6.png)
 
-### Test Case 5: Right-skewed tree (10 null 20 null 30)
+### Output 7
 
-- **Input:** `2 | 10 null 20 null 30`
-- **Expected Output:** Preorder: 10 20 30; Inorder: 10 20 30; Postorder: 30 20 10; BFS: 10 20 30
-- **Status:** PASS
+![Output 7](output/7.png)
 
-**Actual Output:**
-```text
-1. Integer Binary Tree (1..7)
-2. Custom Level-Order String Tree (use 'null' for empty child)
-3. Empty Tree
-Enter choice: Enter space-separated nodes: Preorder   : 10 20 30 
-Inorder    : 10 20 30 
-Postorder  : 30 20 10 
-Level Order: 10 20 30 
--------------------
-Name: Veerla Nikhil Siddharth
-Reg no: 2117250020503
--------------------
-```
+### Output 8
 
-### Test Case 6: Single-node boundary (Root)
+![Output 8](output/8.png)
 
-- **Input:** `2 | Root`
-- **Expected Output:** All 4 traversals print Root
-- **Status:** PASS
+### Output 9
 
-**Actual Output:**
-```text
-1. Integer Binary Tree (1..7)
-2. Custom Level-Order String Tree (use 'null' for empty child)
-3. Empty Tree
-Enter choice: Enter space-separated nodes: Preorder   : Root 
-Inorder    : Root 
-Postorder  : Root 
-Level Order: Root 
--------------------
-Name: Veerla Nikhil Siddharth
-Reg no: 2117250020503
--------------------
-```
+![Output 9](output/9.png)
 
-### Test Case 7: Explicit null root string (null)
+### Output 10
 
-- **Input:** `2 | null`
-- **Expected Output:** Tree is empty
-- **Status:** PASS
-
-**Actual Output:**
-```text
-1. Integer Binary Tree (1..7)
-2. Custom Level-Order String Tree (use 'null' for empty child)
-3. Empty Tree
-Enter choice: Enter space-separated nodes: Tree is empty
--------------------
-Name: Veerla Nikhil Siddharth
-Reg no: 2117250020503
--------------------
-```
-
-### Test Case 8: Blank custom tree input boundary
-
-- **Input:** `2`
-- **Expected Output:** Tree is empty
-- **Status:** PASS
-
-**Actual Output:**
-```text
-1. Integer Binary Tree (1..7)
-2. Custom Level-Order String Tree (use 'null' for empty child)
-3. Empty Tree
-Enter choice: Enter space-separated nodes: Tree is empty
--------------------
-Name: Veerla Nikhil Siddharth
-Reg no: 2117250020503
--------------------
-```
-
-### Test Case 9: Empty Integer tree option (3)
-
-- **Input:** `3`
-- **Expected Output:** Tree is empty
-- **Status:** PASS
-
-**Actual Output:**
-```text
-1. Integer Binary Tree (1..7)
-2. Custom Level-Order String Tree (use 'null' for empty child)
-3. Empty Tree
-Enter choice: Tree is empty
--------------------
-Name: Veerla Nikhil Siddharth
-Reg no: 2117250020503
--------------------
-```
-
-### Test Case 10: Invalid menu choice (9)
-
-- **Input:** `9`
-- **Expected Output:** Invalid choice
-- **Status:** PASS
-
-**Actual Output:**
-```text
-1. Integer Binary Tree (1..7)
-2. Custom Level-Order String Tree (use 'null' for empty child)
-3. Empty Tree
-Enter choice: Invalid choice
--------------------
-Name: Veerla Nikhil Siddharth
-Reg no: 2117250020503
--------------------
-```
-
-## How to Run
-
-```bash
-javac -d bin src/record/VeerlaNikhilSiddharth.java
-java -cp bin record.VeerlaNikhilSiddharth
-```
+![Output 10](output/10.png)

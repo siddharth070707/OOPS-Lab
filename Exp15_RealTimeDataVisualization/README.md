@@ -64,101 +64,42 @@ public class Task1 {
 
 ## Output
 
-### Test Case 1: Initial launch state
+### Output 1
 
-- **Input:** Launch application
-- **Expected Output:** `Status: Stopped (empty chart)`
-- **Actual Output:** `Status: Stopped`
-- **Status:** PASS
+![Output 1](output/1.png)
 
-![Test Case 1](output/tc01.png)
+### Output 2
 
-### Test Case 2: Pause before Start edge case
+![Output 2](output/2.png)
 
-- **Input:** Action: Click `Pause` while stopped
-- **Expected Output:** `Status: Paused (no error)`
-- **Actual Output:** `Status: Paused`
-- **Status:** PASS
+### Output 3
 
-![Test Case 2](output/tc02.png)
+![Output 3](output/3.png)
 
-### Test Case 3: Start live monitoring
+### Output 4
 
-- **Input:** Action: Click `Start`
-- **Expected Output:** `Status: Running`
-- **Actual Output:** `Status: Running`
-- **Status:** PASS
+![Output 4](output/4.png)
 
-![Test Case 3](output/tc03.png)
+### Output 5
 
-### Test Case 4: Live CPU and Memory sample plotted (2.6s)
+![Output 5](output/5.png)
 
-- **Input:** Wait 2.6s after Start
-- **Expected Output:** `Status: Running | CPU = <val>%, Memory = <val>%`
-- **Actual Output:** `Status: Running | CPU = 45.6%, Memory = 1.8%`
-- **Status:** PASS
+### Output 6
 
-![Test Case 4](output/tc04.png)
+![Output 6](output/6.png)
 
-### Test Case 5: Multi-point real-time chart progression (4.8s)
+### Output 7
 
-- **Input:** Wait additional 2.2s
-- **Expected Output:** `Status: Running | CPU = <val>%, Memory = <val>% (multiple points)`
-- **Actual Output:** `Status: Running | CPU = 42.2%, Memory = 2.5%`
-- **Status:** PASS
+![Output 7](output/7.png)
 
-![Test Case 5](output/tc05.png)
+### Output 8
 
-### Test Case 6: Pause mid-monitoring preserving chart points
+![Output 8](output/8.png)
 
-- **Input:** Action: Click `Pause`
-- **Expected Output:** `Status: Paused`
-- **Actual Output:** `Status: Paused`
-- **Status:** PASS
+### Output 9
 
-![Test Case 6](output/tc06.png)
+![Output 9](output/9.png)
 
-### Test Case 7: Resume monitoring after Pause
+### Output 10
 
-- **Input:** Action: Click `Start` and wait 1.5s
-- **Expected Output:** `Status: Running | CPU = <val>%, Memory = <val>%`
-- **Actual Output:** `Status: Running | CPU = 26.1%, Memory = 3.2%`
-- **Status:** PASS
-
-![Test Case 7](output/tc07.png)
-
-### Test Case 8: Stop monitoring and clear chart series
-
-- **Input:** Action: Click `Stop`
-- **Expected Output:** `Status: Stopped (series cleared)`
-- **Actual Output:** `Status: Stopped`
-- **Status:** PASS
-
-![Test Case 8](output/tc08.png)
-
-### Test Case 9: Restart fresh series after Stop
-
-- **Input:** Action: Click `Start` and wait 2.5s
-- **Expected Output:** `Status: Running | CPU = <val>%, Memory = <val>%`
-- **Actual Output:** `Status: Running | CPU = 17.8%, Memory = 1.0%`
-- **Status:** PASS
-
-![Test Case 9](output/tc09.png)
-
-### Test Case 10: Simulated metric retrieval failure (`fail = true`)
-
-- **Input:** Set `fail = true` -> Click `Start`
-- **Expected Output:** `Error: Unable to retrieve data.`
-- **Actual Output:** `Error: Unable to retrieve data.`
-- **Status:** PASS
-
-![Test Case 10](output/tc10.png)
-
-## How to Run
-
-- Maven / Eclipse m2e: Import via **File -> Import -> Maven -> Existing Maven Projects** (`pom.xml` provides JavaFX 21.0.5).
-- If running the main class directly in Eclipse instead of `mvn javafx:run`, add `--module-path /path/to/javafx/lib --add-modules javafx.controls` to VM arguments.
-
-```bash
-mvn compile javafx:run
-```
+![Output 10](output/10.png)
