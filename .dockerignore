@@ -1,0 +1,9 @@
+.git
+.env
+**/.env
+**/output
+**/bin
+**/target
+*.class
+*.properties
+*.log

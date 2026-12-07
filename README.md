@@ -34,3 +34,48 @@ Each `Exp01`–`Exp15` folder is an independent Eclipse project containing its J
    - **Exp 11 (JDBC):** Initialize MySQL with [`Exp11_JDBC/setup.sql`](Exp11_JDBC/setup.sql), configure local gitignored `Exp11_JDBC/.env` (`DB_URL`, `DB_USER`, `DB_PASSWORD`), then run `set -a && . ./.env && set +a && mvn compile exec:java`.
    - **Exp 14 (Media Player):** Run `mvn compile javafx:run` inside [`Exp14_MediaPlayer`](Exp14_MediaPlayer) (loads [`media/sample_tone.wav`](Exp14_MediaPlayer/media/sample_tone.wav) or a file selected via **Open File**).
    - **Exp 15 (Real-Time Data Visualization):** Run `mvn compile javafx:run` inside [`Exp15_RealTimeDataVisualization`](Exp15_RealTimeDataVisualization).
+
+## Running with Docker
+
+Docker builds an Ubuntu 24.04 environment with OpenJDK 21, OpenJFX, MySQL Connector/J, and a MySQL 8.4 service initialized from [`Exp11_JDBC/setup.sql`](Exp11_JDBC/setup.sql).
+
+### 1. Configure Environment Variables
+
+Copy [`.env.example`](.env.example) to `.env` in the repository root and set your passwords (`.env` is gitignored and never committed):
+
+```bash
+cp .env.example .env
+```
+
+### 2. Build the Image
+
+```bash
+docker compose build
+```
+
+### 3. Run Any Experiment
+
+Pass an experiment number (`1`–`15`), or run without arguments for the interactive menu:
+
+```bash
+docker compose run --rm lab 1
+docker compose run --rm lab
+```
+
+- **Experiments 01–09:** Run interactively in the terminal.
+- **Experiment 10 (Sockets):** Starts the TCP server in the background and runs the client against `localhost:5050`.
+- **Experiment 11 (JDBC):** Connects automatically to the `db` MySQL container using `DB_URL`, `DB_USER`, and `DB_PASSWORD` from `.env`.
+- **Experiment 12 (RMI):** Starts the RMI registry/server in the background and runs the multithreaded RMI client.
+- **Experiments 13–15 (Swing & JavaFX GUI on Ubuntu):** Forward the host X11 display (`DISPLAY` and `/tmp/.X11-unix`). Before running `13`, `14`, or `15` on Ubuntu (X11 or Xwayland), grant local container display access and revoke it afterward:
+
+```bash
+xhost +local:docker
+docker compose run --rm lab 13
+xhost -local:docker
+```
+
+### 4. Stop Containers
+
+```bash
+docker compose down
+```

@@ -4,5 +4,7 @@
 *.xml text eol=lf
 *.prefs text eol=lf
 *.sql text eol=lf
+*.sh text eol=lf
+*.yaml text eol=lf
 *.png binary
 *.wav binary
