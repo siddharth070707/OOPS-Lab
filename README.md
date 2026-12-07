@@ -66,13 +66,15 @@ docker compose run --rm lab
 - **Experiment 10 (Sockets):** Starts the TCP server in the background and runs the client against `localhost:5050`.
 - **Experiment 11 (JDBC):** Connects automatically to the `db` MySQL container using `DB_URL`, `DB_USER`, and `DB_PASSWORD` from `.env`.
 - **Experiment 12 (RMI):** Starts the RMI registry/server in the background and runs the multithreaded RMI client.
-- **Experiments 13–15 (Swing & JavaFX GUI on Ubuntu):** Forward the host X11 display (`DISPLAY` and `/tmp/.X11-unix`). Before running `13`, `14`, or `15` on Ubuntu (X11 or Xwayland), grant local container display access and revoke it afterward:
+- **Experiments 13–15 (Swing & JavaFX GUI on Ubuntu):** Forward the host X11 display (`DISPLAY`, `/tmp/.X11-unix`, and `$XAUTHORITY` using `HOST_UID`/`HOST_GID`, defaulting to `1000:1000`). On Ubuntu (X11 or Wayland/Xwayland), ensure `DISPLAY` and `XAUTHORITY` are exported in your desktop shell, or if running on X11 without `XAUTHORITY`, grant local access with `xhost +local:docker` before running `13`, `14`, or `15` (and revoke with `xhost -local:docker` afterward):
 
 ```bash
-xhost +local:docker
 docker compose run --rm lab 13
-xhost -local:docker
+docker compose run --rm lab 14
+docker compose run --rm lab 15
 ```
+
+Audio playback inside the container requires host audio/PulseAudio device forwarding (not configured by default), while the JavaFX MediaPlayer UI, slider, and controls run normally over X11.
 
 ### 4. Stop Containers
 

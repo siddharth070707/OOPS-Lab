@@ -17,15 +17,18 @@ services:
   lab:
     build: .
     image: oops-lab
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
     depends_on:
       db:
         condition: service_healthy
     environment:
       DISPLAY: ${DISPLAY:-:0}
+      XAUTHORITY: /tmp/.Xauthority
       DB_URL: ${DB_URL:-jdbc:mysql://db:3306/college}
       DB_USER: ${DB_USER:-oops_reader}
       DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
     volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ${XAUTHORITY:-/dev/null}:/tmp/.Xauthority:ro
     stdin_open: true
     tty: true
