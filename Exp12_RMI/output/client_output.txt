@@ -1,0 +1,16 @@
+Input:
+2
+C1 300
+C2 150
+
+Output:
+Enter number of clients: Enter Client ID and duration (ms) for client 1: Enter Client ID and duration (ms) for client 2: C1: Request Sent
+C2: Request Sent
+C2 task completed in 150 ms (took 168 ms)
+C1 task completed in 300 ms (took 322 ms)
+
+Total time = 462 ms
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================

@@ -1,0 +1,10 @@
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Server started...
+Server: Waiting...
+Server: Client Connected
+Server: Received: Hello Server
+Server: Connection Closed
+Server: Waiting...

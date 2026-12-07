@@ -1,15 +1,24 @@
-# Exp 13 - Temperature Converter GUI (Swing)
+# Experiment 13: Temperature Converter GUI (Swing)
 
-Java Swing desktop application converting temperatures between Celsius and Fahrenheit with input validation.
+## Aim
+Write a Java Swing GUI application to convert temperatures between Celsius and Fahrenheit.
 
-## Files
+## Program Description
+Builds a `JFrame` using `FlowLayout` with a `JTextField`, `C to F`, `F to C`, and `Clear` buttons, and a `JLabel` displaying results rounded to 2 decimal places with `NumberFormatException` validation.
+
+## Source Code
 - [`src/Task1.java`](src/Task1.java)
 
-## Compile & Run
+## Required Dependencies
+- Standard JDK (`javax.swing.*`, `java.awt.*`) and a graphical display environment
 
+## Compilation and Execution
 ```bash
-javac -d out src/Task1.java
-java -cp out Task1
+javac -d bin src/Task1.java
+java -cp bin Task1
 ```
 
-> **Note:** Requires a graphical display environment.
+## Output
+Saved in [`output/gui_output.png`](output/gui_output.png):
+
+![Experiment 13 Output](output/gui_output.png)

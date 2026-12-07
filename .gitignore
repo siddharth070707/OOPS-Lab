@@ -1,5 +1,20 @@
+# Compiled class files and build directories
 bin/
 out/
 *.class
+
+# Runtime/temporary files
 *.properties
+*.log
+*.tmp
 .DS_Store
+
+# Original PDF and local documents
+*.pdf
+
+# Credentials and environment files
+.env
+*.env
+*credentials*
+*.secret
+*.key

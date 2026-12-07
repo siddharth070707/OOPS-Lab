@@ -1,15 +1,24 @@
-# Exp 15 - Real-Time Data Visualization (JavaFX)
+# Experiment 15: Real-Time Data Visualization (JavaFX)
 
-JavaFX LineChart displaying live CPU and JVM memory usage updated every second via `OperatingSystemMXBean` and `Timeline`.
+## Aim
+Write a JavaFX application that plots live CPU and JVM memory usage in real time.
 
-## Files
+## Program Description
+Uses `com.sun.management.OperatingSystemMXBean` and `Runtime` inside a 1-second `Timeline` `KeyFrame` to update a two-series `LineChart` (`CPU %` and `Memory %`) with Start, Pause, and Stop controls.
+
+## Source Code
 - [`src/Task1.java`](src/Task1.java)
 
-## Compile & Run
+## Required Dependencies
+- **JavaFX SDK** (`javafx.controls`) + `jdk.management` (`com.sun.management.OperatingSystemMXBean`)
 
+## Compilation and Execution
 ```bash
-javac --module-path /path/to/javafx/lib --add-modules javafx.controls -d out src/Task1.java
-java --module-path /path/to/javafx/lib --add-modules javafx.controls -cp out Task1
+javac --module-path /path/to/javafx/lib --add-modules javafx.controls -d bin src/Task1.java
+java --module-path /path/to/javafx/lib --add-modules javafx.controls -cp bin Task1
 ```
 
-> **Note:** Requires JavaFX SDK (`javafx.controls`).
+## Output
+Saved in [`output/gui_output.png`](output/gui_output.png):
+
+![Experiment 15 Output](output/gui_output.png)

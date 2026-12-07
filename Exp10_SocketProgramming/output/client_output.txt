@@ -1,0 +1,12 @@
+Input:
+Hello Server
+
+Output:
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Client: Connected Successfully
+Enter message: Client: Hello Server
+Client: Reply: Welcome Client
+Client: Socket Closed

@@ -1,0 +1,23 @@
+--- Full Binary Tree ---
+Input:
+1(2(4,5),3(6,7))
+
+Output:
+Enter input: Output: Level Order = 1 2 3 4 5 6 7
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+
+========================================
+
+--- Root Format ---
+Input:
+root=1, l=2, r=3
+
+Output:
+Enter input: Output: Preorder = 1 2 3
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------

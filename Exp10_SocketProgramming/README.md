@@ -1,19 +1,54 @@
-# Exp 10 - Client-Server Socket Programming
+# Experiment 10: Client-Server Socket Programming
 
-Implements TCP socket communication between Server and Client on port 5050.
+## Aim
+Write a Java client-server application communicating over TCP sockets.
 
-## Files
+## Program Description
+`Server.java` listens on TCP port `5050`, accepts client connections, logs incoming messages, and replies with `Welcome Client`. `Client.java` connects to `localhost:5050` (or a host argument), sends a user message, and prints the server reply.
+
+## Source Code
 - [`src/task/Server.java`](src/task/Server.java)
 - [`src/task/Client.java`](src/task/Client.java)
 
-## Compile & Run
+## Required Dependencies
+- Standard JDK (`java.net.*`, `java.io.*`)
 
+## Compilation and Execution
 ```bash
-javac -d out src/task/Server.java src/task/Client.java
+javac -d bin src/task/Server.java src/task/Client.java
 # Terminal 1
-java -cp out task.Server
+java -cp bin task.Server
 # Terminal 2
-java -cp out task.Client
+java -cp bin task.Client
 ```
 
-> **Note:** Start `task.Server` in one terminal, then run `task.Client` in another.
+## Output
+### Server ([`output/server_output.txt`](output/server_output.txt))
+```text
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Server started...
+Server: Waiting...
+Server: Client Connected
+Server: Received: Hello Server
+Server: Connection Closed
+Server: Waiting...
+```
+
+### Client ([`output/client_output.txt`](output/client_output.txt))
+```text
+Input:
+Hello Server
+
+Output:
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Client: Connected Successfully
+Enter message: Client: Hello Server
+Client: Reply: Welcome Client
+Client: Socket Closed
+```

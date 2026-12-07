@@ -1,15 +1,27 @@
-# Exp 14 - Media Player (JavaFX)
+# Experiment 14: Media Player (JavaFX)
 
-JavaFX audio/media player featuring Play, Pause, Stop buttons and a seek slider.
+## Aim
+Write a JavaFX desktop media player with playback controls and a seek slider.
 
-## Files
+## Program Description
+Extends `javafx.application.Application` to load an audio/media file via `Media` and `MediaPlayer`, providing Play, Pause, and Stop buttons, a `Slider` synced to playback time, and error status reporting.
+
+## Source Code
 - [`src/programs/Task10.java`](src/programs/Task10.java)
 
-## Compile & Run
+## Required Dependencies
+- **JavaFX SDK** (`javafx.controls`, `javafx.media`) + an accessible local media file at the path configured in `FILE`
 
+## Compilation and Execution
 ```bash
-javac --module-path /path/to/javafx/lib --add-modules javafx.controls,javafx.media -d out src/programs/Task10.java
-java --module-path /path/to/javafx/lib --add-modules javafx.controls,javafx.media -cp out programs.Task10
+javac --module-path /path/to/javafx/lib --add-modules javafx.controls,javafx.media -d bin src/programs/Task10.java
+java --module-path /path/to/javafx/lib --add-modules javafx.controls,javafx.media -cp bin programs.Task10
 ```
 
-> **Note:** Requires JavaFX SDK (`javafx.controls`, `javafx.media`) and a valid local audio file path (configured in `FILE`).
+## Output
+Saved in [`output/gui_output.png`](output/gui_output.png):
+
+![Experiment 14 Output](output/gui_output.png)
+
+## Notes & Limitations
+> **Note:** Compiles and launches cleanly with OpenJFX (`javafx.controls`, `javafx.media`). Because `FILE` in the original source points to a Windows path (`C:/Users/nikhi/Downloads/Girl You Loud (mp3cut.net).mp3`), launching on Linux displays `Error: Unable to load media file.` unless `FILE` is updated to an existing local `.mp3` path.

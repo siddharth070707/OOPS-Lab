@@ -1,0 +1,35 @@
+--- Check Prime ---
+Input:
+1
+7
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: 7 is Prime
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+========================================
+
+--- Range of Primes ---
+Input:
+2
+10 30
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter start and end: Prime numbers:
+11 
+13 
+17 
+19 
+23 
+29 
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================

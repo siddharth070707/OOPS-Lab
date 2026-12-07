@@ -1,0 +1,11 @@
+Input:
+jdbc:mysql://localhost:3306/college
+root
+password
+
+Output:
+Enter Database URL: Enter Username: Enter Password: JDBC Driver not available.
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************

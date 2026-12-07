@@ -1,0 +1,26 @@
+Input:
+1000
+1
+500
+2
+300
+3
+4
+
+Output:
+Enter initial balance: 
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Enter amount: Deposit successful, Balance = 1500
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Enter amount: Withdrawal successful, Balance = 1200
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Balance = 1200
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Exiting
+==============================
+NAME: VEERLA NIKHIL SIDDHARTH
+REG NO: 2117250020503
+==============================

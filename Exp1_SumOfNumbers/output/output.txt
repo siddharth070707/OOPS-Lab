@@ -1,0 +1,23 @@
+--- Valid Input ---
+Input:
+5
+
+Output:
+Enter the number: Sum from 1 is 5 is: 15
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+========================================
+
+--- Negative Input ---
+Input:
+-3
+
+Output:
+Enter the number: Input cannot be negative
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
