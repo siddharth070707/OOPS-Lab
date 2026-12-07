@@ -1,6 +1,4 @@
-# Exp 07 - Exception Handling (Division by Zero)
-
-Handles `ArithmeticException`, `InputMismatchException`, and `finally` blocks.
+# Exp 07 - Exception handling (divide by zero)
 
 ## Program
 
@@ -55,7 +53,20 @@ Enter two numbers: Quotient = 5
 Program execution completed
 ```
 
-### Output 2 (Divide by Zero)
+### Output 2 (Negative Division)
+
+```text
+Input:
+-20 4
+
+Output:
+Veerla Nikhil Siddharth
+2117250020503
+Enter two numbers: Quotient = -5
+Program execution completed
+```
+
+### Output 3 (Divide by Zero)
 
 ```text
 Input:
@@ -65,6 +76,19 @@ Output:
 Veerla Nikhil Siddharth
 2117250020503
 Enter two numbers: Cannot divide by zero
+Program execution completed
+```
+
+### Output 4 (Non-Numeric Invalid Input)
+
+```text
+Input:
+10 abc
+
+Output:
+Veerla Nikhil Siddharth
+2117250020503
+Enter two numbers: Invalid Input
 Program execution completed
 ```
 

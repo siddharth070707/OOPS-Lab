@@ -1,15 +1,33 @@
+--- Concurrent RMI Clients ---
 Input:
 2
 C1 300
 C2 150
 
 Output:
-Enter number of clients: Enter Client ID and duration (ms) for client 1: Enter Client ID and duration (ms) for client 2: C1: Request Sent
-C2: Request Sent
-C2 task completed in 150 ms (took 168 ms)
-C1 task completed in 300 ms (took 322 ms)
+Enter number of clients: Enter Client ID and duration (ms) for client 1: Enter Client ID and duration (ms) for client 2: C2: Request Sent
+C1: Request Sent
+C2 task completed in 150 ms (took 174 ms)
+C1 task completed in 300 ms (took 314 ms)
 
-Total time = 462 ms
+Total time = 454 ms
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+========================================
+
+--- Server Offline Error Case ---
+Input:
+1
+C1 100
+
+Output:
+Enter number of clients: Enter Client ID and duration (ms) for client 1: Client Error: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused
+
+Total time = 65 ms
 ============================
 Name: Veerla Nikhil Siddharth
 Register number: 2117250020503

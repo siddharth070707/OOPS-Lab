@@ -1,6 +1,4 @@
-# Exp 10 - Client-Server Socket Programming
-
-TCP socket client-server communication on port `5050`.
+# Exp 10 - Client-server connection using sockets
 
 ## Program
 
@@ -135,7 +133,7 @@ Server: Connection Closed
 Server: Waiting...
 ```
 
-### Output 2 (Client)
+### Output 2 (Client - Normal Client Connection)
 
 ```text
 Input:
@@ -149,6 +147,18 @@ Veerla Nikhil Siddharth
 Client: Connected Successfully
 Enter message: Client: Hello Server
 Client: Reply: Welcome Client
+Client: Socket Closed
+```
+
+### Output 3 (Client - Server Offline Edge Case)
+
+```text
+Output:
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Unable to connect to the server.
 Client: Socket Closed
 ```
 

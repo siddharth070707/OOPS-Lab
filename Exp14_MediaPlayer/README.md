@@ -1,6 +1,4 @@
-# Exp 14 - Media Player (JavaFX)
-
-JavaFX media player with `FileChooser`, Play/Pause/Stop controls, and seek slider.
+# Exp 14 - Media player (JavaFX)
 
 ## Program
 
@@ -98,13 +96,14 @@ public class Task10 extends Application {
 
 ## Output
 
-### Output 1
+### Output 1 (Playing media/sample_tone.wav)
 
-![Output 1](output/gui_output.png)
+![Output 1 (Playing media/sample_tone.wav)](output/gui_output.png)
 
 ## How to Run
 
-Configured with Maven OpenJFX (`pom.xml`):
+- Maven / Eclipse m2e: Import via **File -> Import -> Maven -> Existing Maven Projects** (`pom.xml` provides JavaFX 21.0.5).
+- If running the main class directly in Eclipse instead of `mvn javafx:run`, add `--module-path /path/to/javafx/lib --add-modules javafx.controls,javafx.media` to VM arguments.
 
 ```bash
 mvn compile javafx:run

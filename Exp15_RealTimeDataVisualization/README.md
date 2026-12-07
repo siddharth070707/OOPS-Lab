@@ -1,6 +1,4 @@
-# Exp 15 - Real-Time Data Visualization (JavaFX)
-
-JavaFX `LineChart` plotting live CPU and JVM memory usage every second.
+# Exp 15 - Real-time data visualization (JavaFX)
 
 ## Program
 
@@ -66,13 +64,14 @@ public class Task1 {
 
 ## Output
 
-### Output 1
+### Output 1 (Live CPU and Memory Chart)
 
-![Output 1](output/gui_output.png)
+![Output 1 (Live CPU and Memory Chart)](output/gui_output.png)
 
 ## How to Run
 
-Configured with Maven OpenJFX (`pom.xml`):
+- Maven / Eclipse m2e: Import via **File -> Import -> Maven -> Existing Maven Projects** (`pom.xml` provides JavaFX 21.0.5).
+- If running the main class directly in Eclipse instead of `mvn javafx:run`, add `--module-path /path/to/javafx/lib --add-modules javafx.controls` to VM arguments.
 
 ```bash
 mvn compile javafx:run

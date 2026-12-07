@@ -27,6 +27,7 @@ public class fibo {
 
           if (n <= 0) {
               System.out.println("Invalid input");
+              sc.close();
               return;
           }
 
@@ -40,6 +41,8 @@ public class fibo {
               count = 0;
               fibonacci(n);
               System.out.println("Function Calls = " + count);
+          } else {
+              System.out.println("Invalid choice");
           }
 
           System.out.println();

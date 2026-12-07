@@ -1,9 +1,22 @@
---- Valid Input ---
+--- Normal Input ---
 Input:
 5
 
 Output:
 Enter the number: Sum from 1 is 5 is: 15
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+========================================
+
+--- Zero Edge Case ---
+Input:
+0
+
+Output:
+Enter the number: Sum from 1 is 0 is: 0
 ============================
 Name: Veerla Nikhil Siddharth
 Register number: 2117250020503

@@ -1,6 +1,4 @@
-# Exp 13 - Temperature Converter GUI (Swing)
-
-Swing desktop GUI converting Celsius and Fahrenheit with input validation.
+# Exp 13 - Temperature converter GUI (Swing)
 
 ## Program
 
@@ -55,9 +53,17 @@ public class Task1 {
 
 ## Output
 
-### Output 1
+### Output 1 (Celsius to Fahrenheit)
 
-![Output 1](output/gui_output.png)
+![Output 1 (Celsius to Fahrenheit)](output/gui_output.png)
+
+### Output 2 (Fahrenheit to Celsius)
+
+![Output 2 (Fahrenheit to Celsius)](output/gui_f_to_c.png)
+
+### Output 3 (Invalid Input)
+
+![Output 3 (Invalid Input)](output/gui_invalid.png)
 
 ## How to Run
 

@@ -10,6 +10,18 @@ Program execution completed
 
 ========================================
 
+--- Negative Division ---
+Input:
+-20 4
+
+Output:
+Veerla Nikhil Siddharth
+2117250020503
+Enter two numbers: Quotient = -5
+Program execution completed
+
+========================================
+
 --- Divide by Zero ---
 Input:
 10 0
@@ -18,4 +30,16 @@ Output:
 Veerla Nikhil Siddharth
 2117250020503
 Enter two numbers: Cannot divide by zero
+Program execution completed
+
+========================================
+
+--- Non-Numeric Invalid Input ---
+Input:
+10 abc
+
+Output:
+Veerla Nikhil Siddharth
+2117250020503
+Enter two numbers: Invalid Input
 Program execution completed

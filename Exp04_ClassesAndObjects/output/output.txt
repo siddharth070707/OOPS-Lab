@@ -1,3 +1,4 @@
+--- Normal Car Operations ---
 Input:
 2
 Honda Civic
@@ -22,6 +23,32 @@ Toyota Camry (Black) has started.
 
 Enter 'start', 'stop', 'change' or 'exit': Honda Civic (Black) has stopped.
 Toyota Camry (Black) has stopped.
+
+Enter 'start', 'stop', 'change' or 'exit': 
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+===============================
+
+========================================
+
+--- Empty Fields & Invalid Command ---
+Input:
+1
+
+
+start
+drive
+stop
+exit
+
+Output:
+Enter number of cars: Enter car model: Enter car color: 
+Enter 'start', 'stop', 'change' or 'exit': null (null) has started.
+
+Enter 'start', 'stop', 'change' or 'exit': Invalid choice.
+
+Enter 'start', 'stop', 'change' or 'exit': null (null) has stopped.
 
 Enter 'start', 'stop', 'change' or 'exit': 
 ================================

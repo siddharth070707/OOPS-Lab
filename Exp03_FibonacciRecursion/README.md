@@ -1,6 +1,4 @@
-# Exp 03 - Fibonacci Sequence using Recursion
-
-Recursive Fibonacci menu supporting sequence printing, Nth term lookup, and call counting.
+# Exp 03 - Fibonacci sequence using recursion
 
 ## Program
 
@@ -34,6 +32,7 @@ public class fibo {
 
           if (n <= 0) {
               System.out.println("Invalid input");
+              sc.close();
               return;
           }
 
@@ -47,6 +46,8 @@ public class fibo {
               count = 0;
               fibonacci(n);
               System.out.println("Function Calls = " + count);
+          } else {
+              System.out.println("Invalid choice");
           }
 
           System.out.println();
@@ -99,7 +100,7 @@ Reg no: 2117250020503
 ====================================
 ```
 
-### Output 3 (Function Calls)
+### Output 3 (Function Calls Count)
 
 ```text
 Input:
@@ -111,6 +112,57 @@ Output:
 2. Fibonacci term
 3. Number of calls
 Enter your choice: Enter n: Function Calls = 15
+
+====================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+====================================
+```
+
+### Output 4 (Edge Case (n=1))
+
+```text
+Input:
+1
+1
+
+Output:
+1. Fibonacci series
+2. Fibonacci term
+3. Number of calls
+Enter your choice: Enter n: Fibonacci sequence: 0 
+====================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+====================================
+```
+
+### Output 5 (Invalid Input (n=0))
+
+```text
+Input:
+1
+0
+
+Output:
+1. Fibonacci series
+2. Fibonacci term
+3. Number of calls
+Enter your choice: Enter n: Invalid input
+```
+
+### Output 6 (Invalid Choice)
+
+```text
+Input:
+5
+4
+
+Output:
+1. Fibonacci series
+2. Fibonacci term
+3. Number of calls
+Enter your choice: Enter n: Invalid choice
 
 ====================================
 Name : Veerla Nikhil Siddharth

@@ -1,6 +1,4 @@
-# Exp 01 - Sum of Numbers from 1 to N
-
-Calculates the sum of integers from 1 to N with negative-input validation.
+# Exp 01 - Sum of numbers from 1 to N
 
 ## Program
 
@@ -38,7 +36,7 @@ public class expone {
 
 ## Output
 
-### Output 1 (Valid Input)
+### Output 1 (Normal Input)
 
 ```text
 Input:
@@ -52,7 +50,21 @@ Register number: 2117250020503
 ============================
 ```
 
-### Output 2 (Negative Input)
+### Output 2 (Zero Edge Case)
+
+```text
+Input:
+0
+
+Output:
+Enter the number: Sum from 1 is 0 is: 0
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+```
+
+### Output 3 (Negative Input)
 
 ```text
 Input:

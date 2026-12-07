@@ -33,7 +33,7 @@ Reg no: 2117250020503
 
 ========================================
 
---- Function Calls ---
+--- Function Calls Count ---
 Input:
 3
 5
@@ -43,6 +43,54 @@ Output:
 2. Fibonacci term
 3. Number of calls
 Enter your choice: Enter n: Function Calls = 15
+
+====================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+====================================
+
+========================================
+
+--- Edge Case (n=1) ---
+Input:
+1
+1
+
+Output:
+1. Fibonacci series
+2. Fibonacci term
+3. Number of calls
+Enter your choice: Enter n: Fibonacci sequence: 0 
+====================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+====================================
+
+========================================
+
+--- Invalid Input (n=0) ---
+Input:
+1
+0
+
+Output:
+1. Fibonacci series
+2. Fibonacci term
+3. Number of calls
+Enter your choice: Enter n: Invalid input
+
+========================================
+
+--- Invalid Choice ---
+Input:
+5
+4
+
+Output:
+1. Fibonacci series
+2. Fibonacci term
+3. Number of calls
+Enter your choice: Enter n: Invalid choice
 
 ====================================
 Name : Veerla Nikhil Siddharth

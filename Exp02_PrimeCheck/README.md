@@ -1,6 +1,4 @@
-# Exp 02 - Prime Number Check and Range Listing
-
-Menu-driven program to check primality of a number or list primes in a range.
+# Exp 02 - Prime number check and range
 
 ## Program
 
@@ -97,7 +95,7 @@ public class exp_two {
 
 ## Output
 
-### Output 1 (Check Prime)
+### Output 1 (Prime Number)
 
 ```text
 Input:
@@ -114,7 +112,41 @@ Register number: 2117250020503
 ============================
 ```
 
-### Output 2 (Range of Primes)
+### Output 2 (Composite Number)
+
+```text
+Input:
+1
+4
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: 4 is Not Prime
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+```
+
+### Output 3 (Edge Case (1))
+
+```text
+Input:
+1
+1
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: 1 is Not Prime
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+```
+
+### Output 4 (Range of Primes)
 
 ```text
 Input:
@@ -131,6 +163,39 @@ Enter your choice: Enter start and end: Prime numbers:
 19 
 23 
 29 
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+```
+
+### Output 5 (Invalid Non-Numeric Input)
+
+```text
+Input:
+1
+abc
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: Invalid input
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+```
+
+### Output 6 (Invalid Menu Choice)
+
+```text
+Input:
+9
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Invalid choice
 ============================
 Name: Veerla Nikhil Siddharth
 Register number: 2117250020503

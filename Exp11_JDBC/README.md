@@ -1,6 +1,4 @@
-# Exp 11 - MySQL Database Connectivity using JDBC
-
-Connects to MySQL via Maven `mysql-connector-j` and `.env` credentials to query `students`.
+# Exp 11 - MySQL database connectivity using JDBC
 
 ## Program
 
@@ -97,7 +95,7 @@ public class mainprg11 {
 
 ## Output
 
-### Output 1
+### Output 1 (Valid Database Connection & Query)
 
 ```text
 Command:
@@ -120,9 +118,24 @@ Veerla Nikhil Siddharth
 ***********************
 ```
 
+### Output 2 (Invalid Database Error Case)
+
+```text
+Command:
+DB_URL="jdbc:mysql://localhost:3306/nonexistent_db" mvn -q exec:java
+
+Output:
+Invalid username.
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+```
+
 ## How to Run
 
-Requires MySQL Server initialized with [`setup.sql`](setup.sql) and local credentials in a gitignored `.env` file (`DB_URL`, `DB_USER`, `DB_PASSWORD`).
+- Eclipse: Import via **File -> Import -> Maven -> Existing Maven Projects** (resolves `mysql-connector-j` from `pom.xml`).
+- Initialize MySQL using [`setup.sql`](setup.sql) and place `DB_URL`, `DB_USER`, `DB_PASSWORD` in a local gitignored `.env` file.
 
 ```bash
 sudo mysql < setup.sql

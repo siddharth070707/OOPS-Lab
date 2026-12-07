@@ -1,3 +1,4 @@
+--- Valid Database Connection & Query ---
 Command:
 set -a && . ./.env && set +a && mvn -q compile exec:java
 
@@ -12,6 +13,19 @@ Dep: ECE
 Name: Priya Nair
 ID: 103
 Dep: IT
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+
+========================================
+
+--- Invalid Database Error Case ---
+Command:
+DB_URL="jdbc:mysql://localhost:3306/nonexistent_db" mvn -q exec:java
+
+Output:
+Invalid username.
 ***********************
 Veerla Nikhil Siddharth
 2117250020503

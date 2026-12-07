@@ -1,0 +1,88 @@
+--- Integer Binary Tree ---
+Input:
+1
+
+Output:
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Preorder   : 1 2 4 5 3 6 7 
+Inorder    : 4 2 5 1 6 3 7 
+Postorder  : 4 5 2 6 7 3 1 
+Level Order: 1 2 3 4 5 6 7 
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+
+========================================
+
+--- Custom String Binary Tree ---
+Input:
+2
+A B C D E null F
+
+Output:
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Preorder   : A B D E C F 
+Inorder    : D B E A C F 
+Postorder  : D E B F C A 
+Level Order: A B C D E F 
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+
+========================================
+
+--- Single Node Edge Case ---
+Input:
+2
+Root
+
+Output:
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Preorder   : Root 
+Inorder    : Root 
+Postorder  : Root 
+Level Order: Root 
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+
+========================================
+
+--- Empty Tree Edge Case ---
+Input:
+3
+
+Output:
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Tree is empty
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+
+========================================
+
+--- Invalid Choice ---
+Input:
+9
+
+Output:
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Invalid choice
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------

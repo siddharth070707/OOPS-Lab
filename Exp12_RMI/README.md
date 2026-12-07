@@ -1,6 +1,4 @@
-# Exp 12 - Multithreaded Server using Java RMI
-
-Distributed RMI `TaskService` handling concurrent multithreaded client requests.
+# Exp 12 - Multithreaded server using Java RMI
 
 ## Program
 
@@ -127,13 +125,13 @@ public class Client {
 
 ```text
 Server Ready
-Server: RMI TCP Connection(6)-127.0.0.1 Processing Request 1 from C1
-Server: RMI TCP Connection(5)-127.0.0.1 Processing Request 2 from C2
-Server: RMI TCP Connection(5)-127.0.0.1 Completed Request 2 from C2
-Server: RMI TCP Connection(6)-127.0.0.1 Completed Request 1 from C1
+Server: RMI TCP Connection(6)-127.0.0.1 Processing Request 1 from C2
+Server: RMI TCP Connection(5)-127.0.0.1 Processing Request 2 from C1
+Server: RMI TCP Connection(6)-127.0.0.1 Completed Request 1 from C2
+Server: RMI TCP Connection(5)-127.0.0.1 Completed Request 2 from C1
 ```
 
-### Output 2 (Client)
+### Output 2 (Client - Concurrent RMI Clients)
 
 ```text
 Input:
@@ -142,12 +140,30 @@ C1 300
 C2 150
 
 Output:
-Enter number of clients: Enter Client ID and duration (ms) for client 1: Enter Client ID and duration (ms) for client 2: C1: Request Sent
-C2: Request Sent
-C2 task completed in 150 ms (took 168 ms)
-C1 task completed in 300 ms (took 322 ms)
+Enter number of clients: Enter Client ID and duration (ms) for client 1: Enter Client ID and duration (ms) for client 2: C2: Request Sent
+C1: Request Sent
+C2 task completed in 150 ms (took 174 ms)
+C1 task completed in 300 ms (took 314 ms)
 
-Total time = 462 ms
+Total time = 454 ms
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+```
+
+### Output 3 (Client - Server Offline Error Case)
+
+```text
+Input:
+1
+C1 100
+
+Output:
+Enter number of clients: Enter Client ID and duration (ms) for client 1: Client Error: Connection refused to host: localhost; nested exception is: 
+	java.net.ConnectException: Connection refused
+
+Total time = 65 ms
 ============================
 Name: Veerla Nikhil Siddharth
 Register number: 2117250020503

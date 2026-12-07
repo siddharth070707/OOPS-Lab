@@ -1,5 +1,5 @@
 Server Ready
-Server: RMI TCP Connection(6)-127.0.0.1 Processing Request 1 from C1
-Server: RMI TCP Connection(5)-127.0.0.1 Processing Request 2 from C2
-Server: RMI TCP Connection(5)-127.0.0.1 Completed Request 2 from C2
-Server: RMI TCP Connection(6)-127.0.0.1 Completed Request 1 from C1
+Server: RMI TCP Connection(6)-127.0.0.1 Processing Request 1 from C2
+Server: RMI TCP Connection(5)-127.0.0.1 Processing Request 2 from C1
+Server: RMI TCP Connection(6)-127.0.0.1 Completed Request 1 from C2
+Server: RMI TCP Connection(5)-127.0.0.1 Completed Request 2 from C1

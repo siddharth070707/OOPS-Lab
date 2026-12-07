@@ -1,6 +1,4 @@
-# Exp 04 - Classes and Objects (Car)
-
-Models a `Car` class and manages an array of `Car` objects interactively.
+# Exp 04 - Classes and objects (Car)
 
 ## Program
 
@@ -91,7 +89,7 @@ public class Car1 {
 
 ## Output
 
-### Output 1
+### Output 1 (Normal Car Operations)
 
 ```text
 Input:
@@ -118,6 +116,33 @@ Toyota Camry (Black) has started.
 
 Enter 'start', 'stop', 'change' or 'exit': Honda Civic (Black) has stopped.
 Toyota Camry (Black) has stopped.
+
+Enter 'start', 'stop', 'change' or 'exit': 
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+===============================
+```
+
+### Output 2 (Empty Fields & Invalid Command)
+
+```text
+Input:
+1
+
+
+start
+drive
+stop
+exit
+
+Output:
+Enter number of cars: Enter car model: Enter car color: 
+Enter 'start', 'stop', 'change' or 'exit': null (null) has started.
+
+Enter 'start', 'stop', 'change' or 'exit': Invalid choice.
+
+Enter 'start', 'stop', 'change' or 'exit': null (null) has stopped.
 
 Enter 'start', 'stop', 'change' or 'exit': 
 ================================

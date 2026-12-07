@@ -1,0 +1,45 @@
+--- Normal Dimensions ---
+Input:
+5
+4
+6
+
+Output:
+Enter the radius: Enter the length: Enter the width: Area of Circle = 78.5, Area of Rectangle = 24.0
+
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+================================
+
+========================================
+
+--- Zero and Decimal Edge Case ---
+Input:
+0
+2.5
+4.2
+
+Output:
+Enter the radius: Enter the length: Enter the width: Area of Circle = 0.0, Area of Rectangle = 10.5
+
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+================================
+
+========================================
+
+--- Negative Invalid Input ---
+Input:
+-2
+4
+5
+
+Output:
+Enter the radius: Enter the length: Enter the width: Invalid input: dimensions cannot be negative.
+
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+================================

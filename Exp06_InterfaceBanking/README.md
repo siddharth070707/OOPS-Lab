@@ -1,6 +1,4 @@
-# Exp 06 - Banking System using Interfaces
-
-Menu-driven banking operations (`deposit`, `withdraw`, `checkBalance`) via a `Bank` interface.
+# Exp 06 - Banking system using interfaces
 
 ## Program
 
@@ -98,16 +96,23 @@ public class main_6 {
 
 ## Output
 
-### Output 1
+### Output 1 (Normal and Invalid Banking Operations)
 
 ```text
 Input:
 1000
 1
 500
+1
+-100
 2
 300
+2
+5000
+2
+0
 3
+9
 4
 
 Output:
@@ -116,10 +121,22 @@ Enter initial balance:
 Enter choice: Enter amount: Deposit successful, Balance = 1500
 
 1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Enter amount: Invalid deposit amount
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
 Enter choice: Enter amount: Withdrawal successful, Balance = 1200
 
 1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Enter amount: Insufficient balance
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Enter amount: Invalid withdrawal amount
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
 Enter choice: Balance = 1200
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Invalid choice
 
 1.Deposit 2.Withdraw 3.Balance 4.Exit
 Enter choice: Exiting

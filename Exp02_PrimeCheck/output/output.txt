@@ -1,4 +1,4 @@
---- Check Prime ---
+--- Prime Number ---
 Input:
 1
 7
@@ -7,6 +7,38 @@ Output:
 1. Check Prime
 2. Range of Prime Numbers
 Enter your choice: Enter a number: 7 is Prime
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+========================================
+
+--- Composite Number ---
+Input:
+1
+4
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: 4 is Not Prime
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+========================================
+
+--- Edge Case (1) ---
+Input:
+1
+1
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: 1 is Not Prime
 ============================
 Name: Veerla Nikhil Siddharth
 Register number: 2117250020503
@@ -29,6 +61,37 @@ Enter your choice: Enter start and end: Prime numbers:
 19 
 23 
 29 
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+========================================
+
+--- Invalid Non-Numeric Input ---
+Input:
+1
+abc
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: Invalid input
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+========================================
+
+--- Invalid Menu Choice ---
+Input:
+9
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Invalid choice
 ============================
 Name: Veerla Nikhil Siddharth
 Register number: 2117250020503
