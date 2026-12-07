@@ -25,21 +25,20 @@ An Eclipse-ready collection of 15 Object-Oriented Programming (Java) lab experim
 | 14 | [Media Player (JavaFX)](Exp14_MediaPlayer) | [`Task10.java`](Exp14_MediaPlayer/src/programs/Task10.java) | [`gui_output.png`](Exp14_MediaPlayer/output/gui_output.png) |
 | 15 | [Real-Time Data Visualization (JavaFX)](Exp15_RealTimeDataVisualization) | [`Task1.java`](Exp15_RealTimeDataVisualization/src/Task1.java) | [`gui_output.png`](Exp15_RealTimeDataVisualization/output/gui_output.png) |
 
-## Importing into Eclipse
+## Importing into Eclipse & Running with Maven
 
-Each experiment folder is a standalone Eclipse project:
+Each experiment folder is a standalone Eclipse project, and **Exp 11**, **Exp 14**, and **Exp 15** also include Maven `pom.xml` configurations:
 
-1. Open **Eclipse IDE** (`File` → `Import...` → `General` → `Existing Projects into Workspace`).
-2. Select the `OOPS-Lab` root directory (or an individual `ExpN_...` folder) and check the experiments to import.
-3. For **Exp 14** and **Exp 15** (JavaFX), configure an Eclipse **User Library** named `JavaFX` pointing to your JavaFX SDK `lib/` folder (`Window` → `Preferences` → `Java` → `Build Path` → `User Libraries`), and add VM arguments when running:
-   ```
-   --module-path /path/to/javafx/lib --add-modules javafx.controls,javafx.media
-   ```
-4. For **Exp 11** (JDBC), add the `mysql-connector-j` JAR to the project's **Build Path** (`Properties` → `Java Build Path` → `Libraries` → `Classpath`).
+1. **Eclipse Java Project Import:** Open **Eclipse IDE** (`File` → `Import...` → `General` → `Existing Projects into Workspace`), select `OOPS-Lab` (or an individual `ExpN_...` folder), and import the projects.
+2. **Maven Import / CLI (Exp 11, Exp 14, Exp 15):** You can also import `Exp11_JDBC`, `Exp14_MediaPlayer`, and `Exp15_RealTimeDataVisualization` via `File` → `Import...` → `Maven` → `Existing Maven Projects`, or run them from the terminal:
+   - **Exp 11 (JDBC):** Initialize MySQL with `mysql -u root -p < Exp11_JDBC/setup.sql`, set `DB_URL`, `DB_USER`, and `DB_PASSWORD`, then run `mvn compile exec:java` inside `Exp11_JDBC`.
+   - **Exp 14 (Media Player):** Run `mvn compile javafx:run` inside `Exp14_MediaPlayer` (plays bundled `media/sample_tone.wav` or any file chosen via **Open File**).
+   - **Exp 15 (Data Visualization):** Run `mvn compile javafx:run` inside `Exp15_RealTimeDataVisualization`.
+3. **Plain Eclipse Java Build Path (without m2e):** For **Exp 14** and **Exp 15**, configure a `JavaFX` User Library pointing to your JavaFX SDK `lib/` folder and pass `--module-path /path/to/javafx/lib --add-modules javafx.controls,javafx.media` in VM arguments. For **Exp 11**, add `mysql-connector-j` to the project Build Path.
 
 ## Compilation & Verification Summary
 
 - **Experiments 1–10, 12, 13:** Compile and run with standard JDK (verified on OpenJDK 25); actual console outputs and Swing GUI screenshot captured in each `output/` directory.
-- **Experiment 11 (JDBC):** Compiles cleanly with standard JDK. Full database execution requires MySQL Server and `mysql-connector-j` at runtime; running without the driver captures the handled `JDBC Driver not available.` output.
-- **Experiment 14 (JavaFX Media Player):** Compiles and launches cleanly with OpenJFX (`javafx.controls`, `javafx.media`). The original source references a Windows MP3 path (`C:/Users/nikhi/Downloads/...`), so the captured GUI screenshot reflects its handled error message until a local media path is supplied.
-- **Experiment 15 (JavaFX Real-Time Data Visualization):** Compiles and runs cleanly with OpenJFX (`javafx.controls`), with live CPU and JVM memory plotting captured in `output/gui_output.png`.
+- **Experiment 11 (JDBC):** Compiles and resolves `com.mysql:mysql-connector-j:9.1.0` via Maven (`mvn compile exec:java`), loads `com.mysql.cj.jdbc.Driver`, and reads credentials from `DB_URL`, `DB_USER`, and `DB_PASSWORD` environment variables. Because no MySQL Server daemon is installed/running on the verification host (`localhost:3306`), live SQL row retrieval from `setup.sql` could not execute here and resulted in the captured `Communications link failure` output.
+- **Experiment 14 (JavaFX Media Player):** Compiles and launches cleanly via Maven (`mvn compile javafx:run`) using OpenJFX 21.0.5, plays the bundled `media/sample_tone.wav` audio file, supports selecting arbitrary local audio files via `FileChooser`, and has live playback verified in `output/gui_output.png`.
+- **Experiment 15 (JavaFX Real-Time Data Visualization):** Compiles with zero warnings and runs cleanly via Maven (`mvn compile javafx:run`) using OpenJFX 21.0.5, with live CPU and JVM memory plotting verified in `output/gui_output.png`.

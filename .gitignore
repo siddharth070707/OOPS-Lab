@@ -1,6 +1,7 @@
 # Compiled class files and build directories
 bin/
 out/
+target/
 *.class
 
 # Runtime/temporary files

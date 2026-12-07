@@ -1,10 +1,10 @@
-Input:
-jdbc:mysql://localhost:3306/college
-root
-password
+Command:
+DB_URL="jdbc:mysql://localhost:3306/college" DB_USER="root" DB_PASSWORD="***" mvn -q compile exec:java
 
 Output:
-Enter Database URL: Enter Username: Enter Password: JDBC Driver not available.
+Database connection failed: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
 ***********************
 Veerla Nikhil Siddharth
 2117250020503

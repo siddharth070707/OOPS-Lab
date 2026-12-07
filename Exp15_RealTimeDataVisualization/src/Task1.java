@@ -22,7 +22,8 @@ public class Task1 {
              c.setTitle("Live CPU and Memory Usage"); c.setCreateSymbols(false);
              XYChart.Series<Number,Number> p = new XYChart.Series<>(); p.setName("CPU %");
              XYChart.Series<Number,Number> q = new XYChart.Series<>(); q.setName("Memory %");
-             c.getData().addAll(p, q);
+             c.getData().add(p);
+             c.getData().add(q);
 
               Timeline t = new Timeline();
               t.getKeyFrames().add(new KeyFrame(Duration.seconds(1), e -> {

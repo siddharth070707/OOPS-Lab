@@ -2,52 +2,88 @@
 // 2117250020503
 
 package programs;
+
 import java.io.File;
-import javafx.animation.*; import javafx.application.*; import javafx.scene.*;
-import javafx.scene.control.*; import javafx.scene.layout.*; import javafx.scene.media.*;
-import javafx.stage.*; import javafx.util.*;
+import javafx.application.*;
+import javafx.scene.*;
+import javafx.scene.control.*;
+import javafx.scene.layout.*;
+import javafx.scene.media.*;
+import javafx.stage.*;
+import javafx.util.*;
 
 public class Task10 extends Application {
-  static final String FILE = "C:/Users/nikhi/Downloads/Girl You Loud (mp3cut.net).mp3";
+    static final String DEFAULT_FILE = "media/sample_tone.wav";
     MediaPlayer mp;
 
-     public void start(Stage s) {
-         Label ti = new Label("Basic Media Player");
-         Label st = new Label("Status: ");
-         Slider sl = new Slider();
-         MediaView mv = new MediaView();
-         Button b1 = new Button("Play"), b2 = new Button("Pause"), b3 = new Button("Stop");
+    private void loadMedia(File file, Label st, Slider sl, MediaView mv) {
+        if (mp != null) {
+            mp.stop();
+            mp.dispose();
+        }
+        try {
+            Media m = new Media(file.toURI().toString());
+            mp = new MediaPlayer(m);
+            mv.setMediaPlayer(mp);
+            mv.setFitWidth(400);
+            mp.setOnError(() -> st.setText("Error: " + mp.getError().getMessage()));
+            mp.setOnReady(() -> {
+                sl.setMax(m.getDuration().toSeconds());
+                st.setText("Status: Ready (" + file.getName() + ")");
+            });
+            mp.setOnEndOfMedia(() -> st.setText("Status: Completed"));
+            mp.currentTimeProperty().addListener((o, x, y) -> {
+                if (!sl.isValueChanging()) sl.setValue(y.toSeconds());
+            });
+            sl.setOnMouseReleased(e -> {
+                if (mp != null) mp.seek(Duration.seconds(sl.getValue()));
+            });
+        } catch (Exception e) {
+            st.setText("Error: Unable to load media file.");
+        }
+    }
 
-          try {
-              Media m = new Media(new File(FILE).toURI().toString());
-              mp = new MediaPlayer(m);
-              mv.setMediaPlayer(mp); mv.setFitWidth(400);
-              mp.setOnError(() -> st.setText("Error: " + mp.getError().getMessage()));
-              mp.setOnReady(() -> sl.setMax(m.getDuration().toSeconds()));
-              mp.currentTimeProperty().addListener((o, x, y) -> {
-                  if (!sl.isValueChanging()) sl.setValue(y.toSeconds());
-              });
-              sl.setOnMouseReleased(e -> mp.seek(Duration.seconds(sl.getValue())));
-          } catch (Exception e) {
-              st.setText("Error: Unable to load media file.");
-          }
+    public void start(Stage s) {
+        Label ti = new Label("Basic Media Player");
+        Label st = new Label("Status: No file loaded");
+        Slider sl = new Slider();
+        MediaView mv = new MediaView();
+        Button b0 = new Button("Open File");
+        Button b1 = new Button("Play"), b2 = new Button("Pause"), b3 = new Button("Stop");
 
-          b1.setOnAction(e -> { if (mp != null) { mp.play(); st.setText("Status: Playing"); } });
-          b2.setOnAction(e -> {
-              if (mp != null && mp.getStatus() == MediaPlayer.Status.PLAYING) {
-                  mp.pause(); st.setText("Status: Paused");
-              }
-          });
-          b3.setOnAction(e -> { if (mp != null) { mp.stop(); st.setText("Status: Stopped"); } });
+        File defaultAudio = new File(DEFAULT_FILE);
+        if (defaultAudio.exists()) {
+            loadMedia(defaultAudio, st, sl, mv);
+        }
 
-          HBox h = new HBox(10, b1, b2, b3); h.setStyle("-fx-alignment:center;");
-          VBox v = new VBox(12, ti, mv, sl, h, st);
-          v.setStyle("-fx-padding:20;-fx-alignment:center;");
+        b0.setOnAction(e -> {
+            FileChooser fc = new FileChooser();
+            fc.setTitle("Select Audio/Media File");
+            fc.getExtensionFilters().add(
+                new FileChooser.ExtensionFilter("Audio/Media Files", "*.wav", "*.mp3", "*.aac", "*.m4a", "*.mp4")
+            );
+            File chosen = fc.showOpenDialog(s);
+            if (chosen != null) {
+                loadMedia(chosen, st, sl, mv);
+            }
+        });
 
-          s.setTitle("Media Player - Veerla Nikhil Siddharth - 2117250020503");
-          s.setScene(new Scene(v, 460, 400));
-          s.show();
-     }
+        b1.setOnAction(e -> { if (mp != null) { mp.play(); st.setText("Status: Playing"); } });
+        b2.setOnAction(e -> {
+            if (mp != null && mp.getStatus() == MediaPlayer.Status.PLAYING) {
+                mp.pause(); st.setText("Status: Paused");
+            }
+        });
+        b3.setOnAction(e -> { if (mp != null) { mp.stop(); st.setText("Status: Stopped"); } });
 
-     public static void main(String[] a) { launch(a); }
+        HBox h = new HBox(10, b0, b1, b2, b3); h.setStyle("-fx-alignment:center;");
+        VBox v = new VBox(12, ti, mv, sl, h, st);
+        v.setStyle("-fx-padding:20;-fx-alignment:center;");
+
+        s.setTitle("Media Player - Veerla Nikhil Siddharth - 2117250020503");
+        s.setScene(new Scene(v, 460, 400));
+        s.show();
+    }
+
+    public static void main(String[] a) { launch(a); }
 }
