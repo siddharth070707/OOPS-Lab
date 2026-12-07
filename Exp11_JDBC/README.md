@@ -1,53 +1,103 @@
-# Experiment 11: MySQL Database Connectivity using JDBC
+# Exp 11 - MySQL Database Connectivity using JDBC
 
-## Aim
-Write a Java program using JDBC to connect to a MySQL database and query records from a `students` table.
+Connects to MySQL via Maven `mysql-connector-j` and `.env` credentials to query `students`.
 
-## Program Description
-Loads `com.mysql.cj.jdbc.Driver` (configured via Maven `mysql-connector-j`), reads database credentials from environment variables (`DB_URL`, `DB_USER`, `DB_PASSWORD`) with interactive `Scanner` fallback if unset, executes `SELECT * FROM students`, and handles `SQLSyntaxErrorException`, `SQLException`, and `ClassNotFoundException`.
+## Program
 
-## Source Code & Configuration
-- [`src/databaseconnection/mainprg11.java`](src/databaseconnection/mainprg11.java)
-- [`pom.xml`](pom.xml) (configures `com.mysql:mysql-connector-j:9.1.0` and `exec-maven-plugin`)
-- [`setup.sql`](setup.sql) (creates `college` database, `students` table, and sample records)
+```java
+package databaseconnection;
 
-## Required Dependencies
-- JDK 21+
-- Apache Maven 3.9+ (automatically downloads `com.mysql:mysql-connector-j`)
-- Running MySQL Server instance
+import java.sql.*;
+import java.util.Scanner;
 
-## Database Initialization & Least-Privilege User
-1. Initialize the `college` database and `students` table:
-   ```bash
-   sudo mysql < setup.sql
-   ```
-2. Create a dedicated least-privilege MySQL user (`SELECT` only on `college.students`):
-   ```bash
-   sudo mysql -e "CREATE USER IF NOT EXISTS 'oops_reader'@'localhost' IDENTIFIED BY '<YOUR_PASSWORD>'; GRANT SELECT ON college.students TO 'oops_reader'@'localhost'; FLUSH PRIVILEGES;"
-   ```
+public class mainprg11 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
 
-## Compilation and Execution
+        String url = System.getenv("DB_URL");
+        if (url == null || url.trim().isEmpty()) {
+            System.out.print("Enter Database URL: ");
+            url = sc.nextLine().trim();
+        } else {
+            url = url.trim();
+        }
 
-### Using Maven (Recommended)
-Create a local gitignored `.env` file inside `Exp11_JDBC/` (never commit credentials):
-```bash
-DB_URL=jdbc:mysql://localhost:3306/college
-DB_USER=oops_reader
-DB_PASSWORD=<YOUR_PASSWORD>
+        String user = System.getenv("DB_USER");
+        if (user == null || user.trim().isEmpty()) {
+            System.out.print("Enter Username: ");
+            user = sc.nextLine().trim();
+        } else {
+            user = user.trim();
+        }
+
+        String pass = System.getenv("DB_PASSWORD");
+        if (pass == null) {
+            System.out.print("Enter Password: ");
+            pass = sc.nextLine();
+        }
+
+        String query = "SELECT * FROM students";
+
+        try {
+            Class.forName("com.mysql.cj.jdbc.Driver");
+            Connection con = DriverManager.getConnection(url, user, pass);
+            System.out.println("\nDatabase successfully connected");
+            Statement stmt = con.createStatement();
+
+            try {
+                ResultSet rs = stmt.executeQuery(query);
+                boolean found = false;
+                while (rs.next()) {
+                    found = true;
+                    System.out.println("Name: " + rs.getString("name"));
+                    System.out.println("ID: " + rs.getInt("id"));
+                    System.out.println("Dep: " + rs.getString("department"));
+                }
+                if (!found) {
+                    System.out.println("No records found.");
+                }
+                rs.close();
+            } catch (SQLSyntaxErrorException e) {
+                if (e.getErrorCode() == 1146) {
+                    System.out.println("Table does not exist.");
+                } else {
+                    System.out.println("SQLSyntaxErrorException: " + e.getMessage());
+                }
+            } catch (SQLException e) {
+                System.out.println(e.getClass().getName());
+                System.out.println(e.getMessage());
+            } finally {
+                stmt.close();
+                con.close();
+            }
+        } catch (SQLException e) {
+            if (e.getMessage().contains("Access denied")) {
+                if (!user.equals("root")) {
+                    System.out.println("Invalid username.");
+                } else {
+                    System.out.println("Incorrect password.");
+                }
+            } else if (e.getMessage().contains("Unknown database")) {
+                System.out.println("Invalid database name.");
+            } else {
+                System.out.println("Database connection failed: " + e.getMessage());
+            }
+        } catch (ClassNotFoundException e) {
+            System.out.println("JDBC Driver not available.");
+        }
+
+        System.out.println("***********************");
+        System.out.println("Veerla Nikhil Siddharth");
+        System.out.println("2117250020503");
+        System.out.println("***********************");
+        sc.close();
+    }
+}
 ```
-Load the environment variables and run with Maven:
-```bash
-set -a && . ./.env && set +a
-mvn compile exec:java
-```
-If `DB_URL`, `DB_USER`, or `DB_PASSWORD` are not set in the environment, the program prompts for them interactively.
-
-### Using Eclipse IDE
-- **Maven import:** `File` → `Import...` → `Maven` → `Existing Maven Projects` → select `Exp11_JDBC` (m2e resolves `mysql-connector-j` automatically).
-- **Plain Java import:** `File` → `Import...` → `General` → `Existing Projects into Workspace`, and add `mysql-connector-j` JAR to `Java Build Path`.
 
 ## Output
-Saved in [`output/output.txt`](output/output.txt):
+
+### Output 1
 
 ```text
 Command:
@@ -68,4 +118,14 @@ Dep: IT
 Veerla Nikhil Siddharth
 2117250020503
 ***********************
+```
+
+## How to Run
+
+Requires MySQL Server initialized with [`setup.sql`](setup.sql) and local credentials in a gitignored `.env` file (`DB_URL`, `DB_USER`, `DB_PASSWORD`).
+
+```bash
+sudo mysql < setup.sql
+set -a && . ./.env && set +a
+mvn compile exec:java
 ```

@@ -1,29 +1,127 @@
-# Experiment 10: Client-Server Socket Programming
+# Exp 10 - Client-Server Socket Programming
 
-## Aim
-Write a Java client-server application communicating over TCP sockets.
+TCP socket client-server communication on port `5050`.
 
-## Program Description
-`Server.java` listens on TCP port `5050`, accepts client connections, logs incoming messages, and replies with `Welcome Client`. `Client.java` connects to `localhost:5050` (or a host argument), sends a user message, and prints the server reply.
+## Program
 
-## Source Code
-- [`src/task/Server.java`](src/task/Server.java)
-- [`src/task/Client.java`](src/task/Client.java)
+### Server.java
 
-## Required Dependencies
-- Standard JDK (`java.net.*`, `java.io.*`)
+```java
+// ===== Server.java =====
+// Veerla Nikhil Siddharth
+// 2117250020503
 
-## Compilation and Execution
-```bash
-javac -d bin src/task/Server.java src/task/Client.java
-# Terminal 1
-java -cp bin task.Server
-# Terminal 2
-java -cp bin task.Client
+package task;
+
+import java.io.*;
+import java.net.*;
+
+public class Server {
+    static final int PORT = 5050;
+
+     static void banner() {
+         System.out.println("----------------------------");
+         System.out.println("Veerla Nikhil Siddharth");
+         System.out.println("2117250020503");
+         System.out.println("----------------------------");
+     }
+
+     static void handle(Socket client) throws IOException {
+         try (Socket s = client;
+              BufferedReader in = new BufferedReader(new InputStreamReader(s.getInputStream()));
+              PrintWriter out = new PrintWriter(s.getOutputStream(), true)) {
+
+                System.out.println("Server: Client Connected");
+
+                String msg = in.readLine();
+                if (msg == null)
+                    msg = "";
+
+                System.out.println("Server: Received: " + msg);
+                out.println("Welcome Client");
+          }
+     }
+
+     public static void main(String[] args) {
+         banner();
+
+          try (ServerSocket ss = new ServerSocket(PORT)) {
+              System.out.println("Server started...");
+
+              while (true) {
+                  System.out.println("Server: Waiting...");
+                  handle(ss.accept());
+                  System.out.println("Server: Connection Closed");
+              }
+          } catch (BindException e) {
+              System.out.println("Port " + PORT + " is already in use.");
+          } catch (IOException e) {
+              System.out.println("Server Error: " + e.getMessage());
+          }
+     }
+}
+```
+
+### Client.java
+
+```java
+// ===== Client.java =====
+// Veerla Nikhil Siddharth
+// 2117250020503
+
+package task;
+
+import java.io.*;
+import java.net.*;
+import java.util.Scanner;
+
+public class Client {
+    static final int PORT = 5050;
+    static void banner() {
+
+          System.out.println("----------------------------");
+          System.out.println("Veerla Nikhil Siddharth");
+          System.out.println("2117250020503");
+          System.out.println("----------------------------");
+     }
+
+     public static void main(String[] args) {
+         String host = args.length > 0 ? args[0] : "localhost";
+
+          banner();
+
+          try (Socket s = new Socket(host, PORT);
+               PrintWriter out = new PrintWriter(s.getOutputStream(), true);
+               BufferedReader in = new BufferedReader(new InputStreamReader(s.getInputStream()));
+               Scanner sc = new Scanner(System.in)) {
+
+                System.out.println("Client: Connected Successfully");
+
+                System.out.print("Enter message: ");
+                String msg = sc.nextLine();
+
+                out.println(msg);
+                System.out.println("Client: " + msg);
+
+                String reply = in.readLine();
+                if (reply != null)
+                    System.out.println("Client: Reply: " + reply);
+
+          } catch (UnknownHostException | ConnectException e) {
+              System.out.println("Unable to connect to the server.");
+          } catch (Exception e) {
+              System.out.println("Connection Error.");
+          }
+
+          System.out.println("Client: Socket Closed");
+     }
+}
 ```
 
 ## Output
-### Server ([`output/server_output.txt`](output/server_output.txt))
+
+### Output 1 (Server)
+
 ```text
 ----------------------------
 Veerla Nikhil Siddharth
@@ -37,7 +135,8 @@ Server: Connection Closed
 Server: Waiting...
 ```
 
-### Client ([`output/client_output.txt`](output/client_output.txt))
+### Output 2 (Client)
+
 ```text
 Input:
 Hello Server
@@ -51,4 +150,12 @@ Client: Connected Successfully
 Enter message: Client: Hello Server
 Client: Reply: Welcome Client
 Client: Socket Closed
+```
+
+## How to Run
+
+```bash
+javac -d bin src/task/Server.java src/task/Client.java
+java -cp bin task.Server   # Terminal 1
+java -cp bin task.Client   # Terminal 2
 ```
