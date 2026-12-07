@@ -40,52 +40,140 @@ public class exp7 {
 
 ## Output
 
-### Output 1 (Valid Division)
+### Test Case 1: Normal exact integer division (20 / 4)
 
+- **Input:** `20 4`
+- **Expected Output:** Quotient = 5, Program execution completed
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-20 4
-
-Output:
 Veerla Nikhil Siddharth
 2117250020503
 Enter two numbers: Quotient = 5
 Program execution completed
 ```
 
-### Output 2 (Negative Division)
+### Test Case 2: Integer truncation division (7 / 2)
 
+- **Input:** `7 2`
+- **Expected Output:** Quotient = 3, Program execution completed
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
--20 4
+Veerla Nikhil Siddharth
+2117250020503
+Enter two numbers: Quotient = 3
+Program execution completed
+```
 
-Output:
+### Test Case 3: Zero numerator boundary (0 / 5)
+
+- **Input:** `0 5`
+- **Expected Output:** Quotient = 0, Program execution completed
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Veerla Nikhil Siddharth
+2117250020503
+Enter two numbers: Quotient = 0
+Program execution completed
+```
+
+### Test Case 4: Negative numerator (-20 / 4)
+
+- **Input:** `-20 4`
+- **Expected Output:** Quotient = -5, Program execution completed
+- **Status:** PASS
+
+**Actual Output:**
+```text
 Veerla Nikhil Siddharth
 2117250020503
 Enter two numbers: Quotient = -5
 Program execution completed
 ```
 
-### Output 3 (Divide by Zero)
+### Test Case 5: Negative denominator (20 / -4)
 
+- **Input:** `20 -4`
+- **Expected Output:** Quotient = -5, Program execution completed
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-10 0
+Veerla Nikhil Siddharth
+2117250020503
+Enter two numbers: Quotient = -5
+Program execution completed
+```
 
-Output:
+### Test Case 6: Both operands negative (-20 / -4)
+
+- **Input:** `-20 -4`
+- **Expected Output:** Quotient = 5, Program execution completed
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Veerla Nikhil Siddharth
+2117250020503
+Enter two numbers: Quotient = 5
+Program execution completed
+```
+
+### Test Case 7: Divide by zero (10 / 0)
+
+- **Input:** `10 0`
+- **Expected Output:** Cannot divide by zero, Program execution completed
+- **Status:** PASS
+
+**Actual Output:**
+```text
 Veerla Nikhil Siddharth
 2117250020503
 Enter two numbers: Cannot divide by zero
 Program execution completed
 ```
 
-### Output 4 (Non-Numeric Invalid Input)
+### Test Case 8: Zero divided by zero (0 / 0)
 
+- **Input:** `0 0`
+- **Expected Output:** Cannot divide by zero, Program execution completed
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-10 abc
+Veerla Nikhil Siddharth
+2117250020503
+Enter two numbers: Cannot divide by zero
+Program execution completed
+```
 
-Output:
+### Test Case 9: Non-numeric first operand (abc 4)
+
+- **Input:** `abc 4`
+- **Expected Output:** Invalid Input, Program execution completed
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Veerla Nikhil Siddharth
+2117250020503
+Enter two numbers: Invalid Input
+Program execution completed
+```
+
+### Test Case 10: Non-numeric second operand (10 xyz)
+
+- **Input:** `10 xyz`
+- **Expected Output:** Invalid Input, Program execution completed
+- **Status:** PASS
+
+**Actual Output:**
+```text
 Veerla Nikhil Siddharth
 2117250020503
 Enter two numbers: Invalid Input

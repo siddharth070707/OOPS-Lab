@@ -63,14 +63,14 @@ public class fibo {
 
 ## Output
 
-### Output 1 (Fibonacci Series)
+### Test Case 1: Fibonacci series (n=7)
 
+- **Input:** `1 | 7`
+- **Expected Output:** Fibonacci sequence: 0 1 1 2 3 5 8
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-1
-7
-
-Output:
 1. Fibonacci series
 2. Fibonacci term
 3. Number of calls
@@ -81,14 +81,50 @@ Reg no: 2117250020503
 ====================================
 ```
 
-### Output 2 (Fibonacci Term)
+### Test Case 2: Series boundary (n=1)
 
+- **Input:** `1 | 1`
+- **Expected Output:** Fibonacci sequence: 0
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-2
-6
+1. Fibonacci series
+2. Fibonacci term
+3. Number of calls
+Enter your choice: Enter n: Fibonacci sequence: 0 
+====================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+====================================
+```
 
-Output:
+### Test Case 3: Series boundary (n=2)
+
+- **Input:** `1 | 2`
+- **Expected Output:** Fibonacci sequence: 0 1
+- **Status:** PASS
+
+**Actual Output:**
+```text
+1. Fibonacci series
+2. Fibonacci term
+3. Number of calls
+Enter your choice: Enter n: Fibonacci sequence: 0 1 
+====================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+====================================
+```
+
+### Test Case 4: Fibonacci term (n=6)
+
+- **Input:** `2 | 6`
+- **Expected Output:** Fibonacci value = 8
+- **Status:** PASS
+
+**Actual Output:**
+```text
 1. Fibonacci series
 2. Fibonacci term
 3. Number of calls
@@ -100,14 +136,52 @@ Reg no: 2117250020503
 ====================================
 ```
 
-### Output 3 (Function Calls Count)
+### Test Case 5: Term boundary (n=1)
 
+- **Input:** `2 | 1`
+- **Expected Output:** Fibonacci value = 1
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-3
-5
+1. Fibonacci series
+2. Fibonacci term
+3. Number of calls
+Enter your choice: Enter n: Fibonacci value = 1
 
-Output:
+====================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+====================================
+```
+
+### Test Case 6: Term larger input (n=10)
+
+- **Input:** `2 | 10`
+- **Expected Output:** Fibonacci value = 55
+- **Status:** PASS
+
+**Actual Output:**
+```text
+1. Fibonacci series
+2. Fibonacci term
+3. Number of calls
+Enter your choice: Enter n: Fibonacci value = 55
+
+====================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+====================================
+```
+
+### Test Case 7: Recursive call count (n=5)
+
+- **Input:** `3 | 5`
+- **Expected Output:** Function Calls = 15
+- **Status:** PASS
+
+**Actual Output:**
+```text
 1. Fibonacci series
 2. Fibonacci term
 3. Number of calls
@@ -119,46 +193,47 @@ Reg no: 2117250020503
 ====================================
 ```
 
-### Output 4 (Edge Case (n=1))
+### Test Case 8: Recursive call count boundary (n=1)
 
+- **Input:** `3 | 1`
+- **Expected Output:** Function Calls = 1
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-1
-1
-
-Output:
 1. Fibonacci series
 2. Fibonacci term
 3. Number of calls
-Enter your choice: Enter n: Fibonacci sequence: 0 
+Enter your choice: Enter n: Function Calls = 1
+
 ====================================
 Name : Veerla Nikhil Siddharth
 Reg no: 2117250020503
 ====================================
 ```
 
-### Output 5 (Invalid Input (n=0))
+### Test Case 9: Invalid zero input (n=0)
 
+- **Input:** `1 | 0`
+- **Expected Output:** Invalid input
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-1
-0
-
-Output:
 1. Fibonacci series
 2. Fibonacci term
 3. Number of calls
 Enter your choice: Enter n: Invalid input
 ```
 
-### Output 6 (Invalid Choice)
+### Test Case 10: Invalid menu choice (5)
 
+- **Input:** `5 | 4`
+- **Expected Output:** Invalid choice
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-5
-4
-
-Output:
 1. Fibonacci series
 2. Fibonacci term
 3. Number of calls

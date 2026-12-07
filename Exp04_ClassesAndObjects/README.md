@@ -89,33 +89,16 @@ public class Car1 {
 
 ## Output
 
-### Output 1 (Normal Car Operations)
+### Test Case 1: Single car start and exit
 
+- **Input:** `1 | Tesla | Red | start | exit`
+- **Expected Output:** Tesla (Red) has started.
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-2
-Honda Civic
-Red
-Toyota Camry
-Blue
-start
-change
-Black
-start
-stop
-exit
-
-Output:
-Enter number of cars: Enter car model: Enter car color: Enter car model: Enter car color: 
-Enter 'start', 'stop', 'change' or 'exit': Honda Civic (Red) has started.
-Toyota Camry (Blue) has started.
-
-Enter 'start', 'stop', 'change' or 'exit': Enter new color: 
-Enter 'start', 'stop', 'change' or 'exit': Honda Civic (Black) has started.
-Toyota Camry (Black) has started.
-
-Enter 'start', 'stop', 'change' or 'exit': Honda Civic (Black) has stopped.
-Toyota Camry (Black) has stopped.
+Enter number of cars: Enter car model: Enter car color: 
+Enter 'start', 'stop', 'change' or 'exit': Tesla (Red) has started.
 
 Enter 'start', 'stop', 'change' or 'exit': 
 ================================
@@ -124,26 +107,166 @@ Reg no: 2117250020503
 ===============================
 ```
 
-### Output 2 (Empty Fields & Invalid Command)
+### Test Case 2: Single car stop and exit
 
+- **Input:** `1 | BMW | Black | stop | exit`
+- **Expected Output:** BMW (Black) has stopped.
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-1
+Enter number of cars: Enter car model: Enter car color: 
+Enter 'start', 'stop', 'change' or 'exit': BMW (Black) has stopped.
 
+Enter 'start', 'stop', 'change' or 'exit': 
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+===============================
+```
 
-start
-drive
-stop
-exit
+### Test Case 3: Multiple cars start and stop
 
-Output:
+- **Input:** `2 | Honda | Red | Toyota | Blue | start | stop | exit`
+- **Expected Output:** Both cars start and stop in order
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter number of cars: Enter car model: Enter car color: Enter car model: Enter car color: 
+Enter 'start', 'stop', 'change' or 'exit': Honda (Red) has started.
+Toyota (Blue) has started.
+
+Enter 'start', 'stop', 'change' or 'exit': Honda (Red) has stopped.
+Toyota (Blue) has stopped.
+
+Enter 'start', 'stop', 'change' or 'exit': 
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+===============================
+```
+
+### Test Case 4: Change car color then start
+
+- **Input:** `1 | Audi | White | change | Silver | start | exit`
+- **Expected Output:** Audi (Silver) has started.
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter number of cars: Enter car model: Enter car color: 
+Enter 'start', 'stop', 'change' or 'exit': Enter new color: 
+Enter 'start', 'stop', 'change' or 'exit': Audi (Silver) has started.
+
+Enter 'start', 'stop', 'change' or 'exit': 
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+===============================
+```
+
+### Test Case 5: Change car color to empty string (null)
+
+- **Input:** `1 | Ford | Green | change |  | start | exit`
+- **Expected Output:** Ford (null) has started.
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter number of cars: Enter car model: Enter car color: 
+Enter 'start', 'stop', 'change' or 'exit': Enter new color: 
+Enter 'start', 'stop', 'change' or 'exit': Ford (null) has started.
+
+Enter 'start', 'stop', 'change' or 'exit': 
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+===============================
+```
+
+### Test Case 6: Empty model and color on creation
+
+- **Input:** `1 |  |  | start | exit`
+- **Expected Output:** null (null) has started.
+- **Status:** PASS
+
+**Actual Output:**
+```text
 Enter number of cars: Enter car model: Enter car color: 
 Enter 'start', 'stop', 'change' or 'exit': null (null) has started.
 
+Enter 'start', 'stop', 'change' or 'exit': 
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+===============================
+```
+
+### Test Case 7: Case-insensitive commands (START, STOP, EXIT)
+
+- **Input:** `1 | Kia | Yellow | START | STOP | EXIT`
+- **Expected Output:** Kia (Yellow) starts and stops
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter number of cars: Enter car model: Enter car color: 
+Enter 'start', 'stop', 'change' or 'exit': Kia (Yellow) has started.
+
+Enter 'start', 'stop', 'change' or 'exit': Kia (Yellow) has stopped.
+
+Enter 'start', 'stop', 'change' or 'exit': 
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+===============================
+```
+
+### Test Case 8: Invalid menu command handling
+
+- **Input:** `1 | Tata | Blue | drive | exit`
+- **Expected Output:** Invalid choice.
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter number of cars: Enter car model: Enter car color: 
 Enter 'start', 'stop', 'change' or 'exit': Invalid choice.
 
-Enter 'start', 'stop', 'change' or 'exit': null (null) has stopped.
+Enter 'start', 'stop', 'change' or 'exit': 
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+===============================
+```
 
+### Test Case 9: Zero cars boundary
+
+- **Input:** `0 | start | exit`
+- **Expected Output:** No car output printed; exits cleanly
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter number of cars: 
+Enter 'start', 'stop', 'change' or 'exit': 
+Enter 'start', 'stop', 'change' or 'exit': 
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+===============================
+```
+
+### Test Case 10: Immediate exit without actions
+
+- **Input:** `1 | Swift | Grey | exit`
+- **Expected Output:** Prints student footer and exits cleanly
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter number of cars: Enter car model: Enter car color: 
 Enter 'start', 'stop', 'change' or 'exit': 
 ================================
 Name : Veerla Nikhil Siddharth

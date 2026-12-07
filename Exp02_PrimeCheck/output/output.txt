@@ -1,4 +1,22 @@
---- Prime Number ---
+--- Test Case 1: Smallest prime number (2) ---
+Input:
+1
+2
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: 2 is Prime
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+Status: PASS
+
+========================================
+
+--- Test Case 2: Typical odd prime (7) ---
 Input:
 1
 7
@@ -12,9 +30,11 @@ Name: Veerla Nikhil Siddharth
 Register number: 2117250020503
 ============================
 
+Status: PASS
+
 ========================================
 
---- Composite Number ---
+--- Test Case 3: Composite number (4) ---
 Input:
 1
 4
@@ -28,9 +48,11 @@ Name: Veerla Nikhil Siddharth
 Register number: 2117250020503
 ============================
 
+Status: PASS
+
 ========================================
 
---- Edge Case (1) ---
+--- Test Case 4: Boundary input (1) ---
 Input:
 1
 1
@@ -44,9 +66,65 @@ Name: Veerla Nikhil Siddharth
 Register number: 2117250020503
 ============================
 
+Status: PASS
+
 ========================================
 
---- Range of Primes ---
+--- Test Case 5: Boundary input (0) ---
+Input:
+1
+0
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: 0 is Not Prime
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+Status: PASS
+
+========================================
+
+--- Test Case 6: Negative number (-7) ---
+Input:
+1
+-7
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: -7 is Not Prime
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+Status: PASS
+
+========================================
+
+--- Test Case 7: Invalid non-numeric input (abc) ---
+Input:
+1
+abc
+
+Output:
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: Invalid input
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+
+Status: PASS
+
+========================================
+
+--- Test Case 8: Range of prime numbers (10 to 30) ---
 Input:
 2
 10 30
@@ -66,25 +144,29 @@ Name: Veerla Nikhil Siddharth
 Register number: 2117250020503
 ============================
 
+Status: PASS
+
 ========================================
 
---- Invalid Non-Numeric Input ---
+--- Test Case 9: Inverted range boundary (20 to 10) ---
 Input:
-1
-abc
+2
+20 10
 
 Output:
 1. Check Prime
 2. Range of Prime Numbers
-Enter your choice: Enter a number: Invalid input
+Enter your choice: Enter start and end: Prime numbers:
 ============================
 Name: Veerla Nikhil Siddharth
 Register number: 2117250020503
 ============================
 
+Status: PASS
+
 ========================================
 
---- Invalid Menu Choice ---
+--- Test Case 10: Invalid menu choice (9) ---
 Input:
 9
 
@@ -96,3 +178,5 @@ Enter your choice: Invalid choice
 Name: Veerla Nikhil Siddharth
 Register number: 2117250020503
 ============================
+
+Status: PASS

@@ -76,15 +76,14 @@ public class main1 {
 
 ## Output
 
-### Output 1 (Normal Dimensions)
+### Test Case 1: Normal integer dimensions (5, 4, 6)
 
+- **Input:** `5 | 4 | 6`
+- **Expected Output:** Area of Circle = 78.5, Area of Rectangle = 24.0
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-5
-4
-6
-
-Output:
 Enter the radius: Enter the length: Enter the width: Area of Circle = 78.5, Area of Rectangle = 24.0
 
 ================================
@@ -93,16 +92,15 @@ Reg no: 2117250020503
 ================================
 ```
 
-### Output 2 (Zero and Decimal Edge Case)
+### Test Case 2: Unit dimensions (1, 1, 1)
 
+- **Input:** `1 | 1 | 1`
+- **Expected Output:** Area of Circle = 3.14, Area of Rectangle = 1.0
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-0
-2.5
-4.2
-
-Output:
-Enter the radius: Enter the length: Enter the width: Area of Circle = 0.0, Area of Rectangle = 10.5
+Enter the radius: Enter the length: Enter the width: Area of Circle = 3.14, Area of Rectangle = 1.0
 
 ================================
 Name : Veerla Nikhil Siddharth
@@ -110,15 +108,126 @@ Reg no: 2117250020503
 ================================
 ```
 
-### Output 3 (Negative Invalid Input)
+### Test Case 3: Decimal dimensions (2.5, 3.5, 4.2)
 
+- **Input:** `2.5 | 3.5 | 4.2`
+- **Expected Output:** Area of Circle = 19.63, Area of Rectangle = 14.7
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
--2
-4
-5
+Enter the radius: Enter the length: Enter the width: Area of Circle = 19.63, Area of Rectangle = 14.7
 
-Output:
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+================================
+```
+
+### Test Case 4: Zero circle radius boundary (0, 4, 5)
+
+- **Input:** `0 | 4 | 5`
+- **Expected Output:** Area of Circle = 0.0, Area of Rectangle = 20.0
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter the radius: Enter the length: Enter the width: Area of Circle = 0.0, Area of Rectangle = 20.0
+
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+================================
+```
+
+### Test Case 5: Zero rectangle side boundary (3, 0, 5)
+
+- **Input:** `3 | 0 | 5`
+- **Expected Output:** Area of Circle = 28.26, Area of Rectangle = 0.0
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter the radius: Enter the length: Enter the width: Area of Circle = 28.26, Area of Rectangle = 0.0
+
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+================================
+```
+
+### Test Case 6: All zeros boundary (0, 0, 0)
+
+- **Input:** `0 | 0 | 0`
+- **Expected Output:** Area of Circle = 0.0, Area of Rectangle = 0.0
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter the radius: Enter the length: Enter the width: Area of Circle = 0.0, Area of Rectangle = 0.0
+
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+================================
+```
+
+### Test Case 7: Large dimensions (100, 250, 40)
+
+- **Input:** `100 | 250 | 40`
+- **Expected Output:** Area of Circle = 31400.0, Area of Rectangle = 10000.0
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter the radius: Enter the length: Enter the width: Area of Circle = 31400.0, Area of Rectangle = 10000.0
+
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+================================
+```
+
+### Test Case 8: Negative radius invalid (-2, 4, 5)
+
+- **Input:** `-2 | 4 | 5`
+- **Expected Output:** Invalid input: dimensions cannot be negative.
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter the radius: Enter the length: Enter the width: Invalid input: dimensions cannot be negative.
+
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+================================
+```
+
+### Test Case 9: Negative length invalid (3, -4, 5)
+
+- **Input:** `3 | -4 | 5`
+- **Expected Output:** Invalid input: dimensions cannot be negative.
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter the radius: Enter the length: Enter the width: Invalid input: dimensions cannot be negative.
+
+================================
+Name : Veerla Nikhil Siddharth
+Reg no: 2117250020503
+================================
+```
+
+### Test Case 10: Negative width invalid (3, 4, -5)
+
+- **Input:** `3 | 4 | -5`
+- **Expected Output:** Invalid input: dimensions cannot be negative.
+- **Status:** PASS
+
+**Actual Output:**
+```text
 Enter the radius: Enter the length: Enter the width: Invalid input: dimensions cannot be negative.
 
 ================================

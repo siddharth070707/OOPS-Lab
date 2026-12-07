@@ -1,6 +1,6 @@
---- Valid Database Connection & Query ---
-Command:
-set -a && . ./.env && set +a && mvn -q compile exec:java
+--- Test Case 1: Valid connection and SELECT * FROM students via env vars ---
+Input:
+DB_URL=jdbc:mysql://localhost:3306/college, DB_USER=oops_reader, DB_PASSWORD=***
 
 Output:
 Database successfully connected
@@ -18,11 +18,110 @@ Veerla Nikhil Siddharth
 2117250020503
 ***********************
 
+Status: PASS
+
 ========================================
 
---- Invalid Database Error Case ---
-Command:
-DB_URL="jdbc:mysql://localhost:3306/nonexistent_db" mvn -q exec:java
+--- Test Case 2: Interactive Scanner input fallback when env vars unset ---
+Input:
+stdin: jdbc:mysql://localhost:3306/college | oops_reader | ***
+
+Output:
+Enter Database URL: Enter Username: Enter Password: 
+Database successfully connected
+Name: Veerla Nikhil Siddharth
+ID: 101
+Dep: CSE
+Name: Aarav Sharma
+ID: 102
+Dep: ECE
+Name: Priya Nair
+ID: 103
+Dep: IT
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+
+Status: PASS
+
+========================================
+
+--- Test Case 3: Whitespace-padded DB_URL boundary ---
+Input:
+DB_URL="  jdbc:mysql://localhost:3306/college  ", DB_USER=oops_reader, DB_PASSWORD=***
+
+Output:
+Database successfully connected
+Name: Veerla Nikhil Siddharth
+ID: 101
+Dep: CSE
+Name: Aarav Sharma
+ID: 102
+Dep: ECE
+Name: Priya Nair
+ID: 103
+Dep: IT
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+
+Status: PASS
+
+========================================
+
+--- Test Case 4: Whitespace-padded DB_USER boundary ---
+Input:
+DB_URL=jdbc:mysql://localhost:3306/college, DB_USER="  oops_reader  ", DB_PASSWORD=***
+
+Output:
+Database successfully connected
+Name: Veerla Nikhil Siddharth
+ID: 101
+Dep: CSE
+Name: Aarav Sharma
+ID: 102
+Dep: ECE
+Name: Priya Nair
+ID: 103
+Dep: IT
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+
+Status: PASS
+
+========================================
+
+--- Test Case 5: JDBC URL with connection options ---
+Input:
+DB_URL=jdbc:mysql://localhost:3306/college?useSSL=false&allowPublicKeyRetrieval=true, DB_USER=oops_reader, DB_PASSWORD=***
+
+Output:
+Database successfully connected
+Name: Veerla Nikhil Siddharth
+ID: 101
+Dep: CSE
+Name: Aarav Sharma
+ID: 102
+Dep: ECE
+Name: Priya Nair
+ID: 103
+Dep: IT
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+
+Status: PASS
+
+========================================
+
+--- Test Case 6: Unauthorized or nonexistent database ---
+Input:
+DB_URL=jdbc:mysql://localhost:3306/nonexistent_db, DB_USER=oops_reader, DB_PASSWORD=***
 
 Output:
 Invalid username.
@@ -30,3 +129,67 @@ Invalid username.
 Veerla Nikhil Siddharth
 2117250020503
 ***********************
+
+Status: PASS
+
+========================================
+
+--- Test Case 7: Invalid password for non-root user ---
+Input:
+DB_URL=jdbc:mysql://localhost:3306/college, DB_USER=oops_reader, DB_PASSWORD=***
+
+Output:
+Invalid username.
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+
+Status: PASS
+
+========================================
+
+--- Test Case 8: Invalid password for root user ---
+Input:
+DB_URL=jdbc:mysql://localhost:3306/college, DB_USER=root, DB_PASSWORD=***
+
+Output:
+Incorrect password.
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+
+Status: PASS
+
+========================================
+
+--- Test Case 9: Unreachable MySQL server port (3399) ---
+Input:
+DB_URL=jdbc:mysql://localhost:3399/college, DB_USER=oops_reader, DB_PASSWORD=***
+
+Output:
+Database connection failed: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+
+Status: PASS
+
+========================================
+
+--- Test Case 10: Missing JDBC driver on classpath ---
+Input:
+Classpath without mysql-connector-j.jar
+
+Output:
+JDBC Driver not available.
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+
+Status: PASS

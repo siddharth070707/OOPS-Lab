@@ -8,3 +8,27 @@ Server: Client Connected
 Server: Received: Hello Server
 Server: Connection Closed
 Server: Waiting...
+Server: Client Connected
+Server: Received: Test-123!@#
+Server: Connection Closed
+Server: Waiting...
+Server: Client Connected
+Server: Received: Object Oriented Programming Lab Socket Test
+Server: Connection Closed
+Server: Waiting...
+Server: Client Connected
+Server: Received: 
+Server: Connection Closed
+Server: Waiting...
+Server: Client Connected
+Server: Received: Ping from localhost
+Server: Connection Closed
+Server: Waiting...
+Server: Client Connected
+Server: Received: Loopback check
+Server: Connection Closed
+Server: Waiting...
+Server: Client Connected
+Server: Received: Second client message
+Server: Connection Closed
+Server: Waiting...

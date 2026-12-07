@@ -118,7 +118,180 @@ public class Client {
 
 ## Output
 
-### Output 1 (Server)
+### Test Case 1: Normal message exchange
+
+- **Input:** `args=[] | message=Hello Server`
+- **Expected Output:** Server receives Hello Server; Client receives Welcome Client
+- **Status:** PASS
+
+**Actual Output:**
+```text
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Client: Connected Successfully
+Enter message: Client: Hello Server
+Client: Reply: Welcome Client
+Client: Socket Closed
+```
+
+### Test Case 2: Alphanumeric and symbols message
+
+- **Input:** `args=[] | message=Test-123!@#`
+- **Expected Output:** Server receives Test-123!@#; Client receives Welcome Client
+- **Status:** PASS
+
+**Actual Output:**
+```text
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Client: Connected Successfully
+Enter message: Client: Test-123!@#
+Client: Reply: Welcome Client
+Client: Socket Closed
+```
+
+### Test Case 3: Long sentence message
+
+- **Input:** `args=[] | message=Object Oriented Programming Lab Socket Test`
+- **Expected Output:** Server receives full sentence; Client receives Welcome Client
+- **Status:** PASS
+
+**Actual Output:**
+```text
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Client: Connected Successfully
+Enter message: Client: Object Oriented Programming Lab Socket Test
+Client: Reply: Welcome Client
+Client: Socket Closed
+```
+
+### Test Case 4: Empty message boundary
+
+- **Input:** `args=[] | message=<empty>`
+- **Expected Output:** Server receives empty string; Client receives Welcome Client
+- **Status:** PASS
+
+**Actual Output:**
+```text
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Client: Connected Successfully
+Enter message: Client: 
+Client: Reply: Welcome Client
+Client: Socket Closed
+```
+
+### Test Case 5: Explicit localhost argument
+
+- **Input:** `args=['localhost'] | message=Ping from localhost`
+- **Expected Output:** Connects to localhost:5050 and receives Welcome Client
+- **Status:** PASS
+
+**Actual Output:**
+```text
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Client: Connected Successfully
+Enter message: Client: Ping from localhost
+Client: Reply: Welcome Client
+Client: Socket Closed
+```
+
+### Test Case 6: Explicit IPv4 loopback argument (127.0.0.1)
+
+- **Input:** `args=['127.0.0.1'] | message=Loopback check`
+- **Expected Output:** Connects to 127.0.0.1:5050 and receives Welcome Client
+- **Status:** PASS
+
+**Actual Output:**
+```text
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Client: Connected Successfully
+Enter message: Client: Loopback check
+Client: Reply: Welcome Client
+Client: Socket Closed
+```
+
+### Test Case 7: Sequential multi-client request (Client B after Client A)
+
+- **Input:** `args=[] | message=Second client message`
+- **Expected Output:** Server handles multiple sequential connections
+- **Status:** PASS
+
+**Actual Output:**
+```text
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Client: Connected Successfully
+Enter message: Client: Second client message
+Client: Reply: Welcome Client
+Client: Socket Closed
+```
+
+### Test Case 8: Duplicate server on already-bound port 5050
+
+- **Input:** `Start second task.Server while port 5050 is bound`
+- **Expected Output:** Port 5050 is already in use.
+- **Status:** PASS
+
+**Actual Output:**
+```text
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Port 5050 is already in use.
+```
+
+### Test Case 9: Client connection when server is offline
+
+- **Input:** `Server stopped | message=Hello`
+- **Expected Output:** Unable to connect to the server.
+- **Status:** PASS
+
+**Actual Output:**
+```text
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Unable to connect to the server.
+Client: Socket Closed
+```
+
+### Test Case 10: Client connection to invalid hostname
+
+- **Input:** `args=["nonexistent.invalid.host"] | message=Hello`
+- **Expected Output:** Unable to connect to the server.
+- **Status:** PASS
+
+**Actual Output:**
+```text
+----------------------------
+Veerla Nikhil Siddharth
+2117250020503
+----------------------------
+Unable to connect to the server.
+Client: Socket Closed
+```
+
+### Server Execution Log
 
 ```text
 ----------------------------
@@ -131,35 +304,30 @@ Server: Client Connected
 Server: Received: Hello Server
 Server: Connection Closed
 Server: Waiting...
-```
-
-### Output 2 (Client - Normal Client Connection)
-
-```text
-Input:
-Hello Server
-
-Output:
-----------------------------
-Veerla Nikhil Siddharth
-2117250020503
-----------------------------
-Client: Connected Successfully
-Enter message: Client: Hello Server
-Client: Reply: Welcome Client
-Client: Socket Closed
-```
-
-### Output 3 (Client - Server Offline Edge Case)
-
-```text
-Output:
-----------------------------
-Veerla Nikhil Siddharth
-2117250020503
-----------------------------
-Unable to connect to the server.
-Client: Socket Closed
+Server: Client Connected
+Server: Received: Test-123!@#
+Server: Connection Closed
+Server: Waiting...
+Server: Client Connected
+Server: Received: Object Oriented Programming Lab Socket Test
+Server: Connection Closed
+Server: Waiting...
+Server: Client Connected
+Server: Received: 
+Server: Connection Closed
+Server: Waiting...
+Server: Client Connected
+Server: Received: Ping from localhost
+Server: Connection Closed
+Server: Waiting...
+Server: Client Connected
+Server: Received: Loopback check
+Server: Connection Closed
+Server: Waiting...
+Server: Client Connected
+Server: Received: Second client message
+Server: Connection Closed
+Server: Waiting...
 ```
 
 ## How to Run

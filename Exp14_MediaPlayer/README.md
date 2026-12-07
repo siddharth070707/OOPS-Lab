@@ -96,9 +96,95 @@ public class Task10 extends Application {
 
 ## Output
 
-### Output 1 (Playing media/sample_tone.wav)
+### Test Case 1: Startup load of bundled sample audio
 
-![Output 1 (Playing media/sample_tone.wav)](output/gui_output.png)
+- **Input:** Launch inside `Exp14_MediaPlayer` with `media/sample_tone.wav`
+- **Expected Output:** `Status: Ready (sample_tone.wav)`
+- **Actual Output:** `Status: Ready (sample_tone.wav)`
+- **Status:** PASS
+
+![Test Case 1](output/tc01.png)
+
+### Test Case 2: Start playback with Play button
+
+- **Input:** Action: Click `Play`
+- **Expected Output:** `Status: Playing`
+- **Actual Output:** `Status: Playing`
+- **Status:** PASS
+
+![Test Case 2](output/tc02.png)
+
+### Test Case 3: Playback progression and seek slider advance
+
+- **Input:** Wait 1.0s during playback
+- **Expected Output:** `Status: Playing (slider advances)`
+- **Actual Output:** `Status: Playing`
+- **Status:** PASS
+
+![Test Case 3](output/tc03.png)
+
+### Test Case 4: Pause active playback
+
+- **Input:** Action: Click `Pause`
+- **Expected Output:** `Status: Paused`
+- **Actual Output:** `Status: Paused`
+- **Status:** PASS
+
+![Test Case 4](output/tc04.png)
+
+### Test Case 5: Resume playback from paused state
+
+- **Input:** Action: Click `Play`
+- **Expected Output:** `Status: Playing`
+- **Actual Output:** `Status: Playing`
+- **Status:** PASS
+
+![Test Case 5](output/tc05.png)
+
+### Test Case 6: Pause when already paused (idempotent guard)
+
+- **Input:** Action: Click `Pause` while paused
+- **Expected Output:** `Status: Paused`
+- **Actual Output:** `Status: Paused`
+- **Status:** PASS
+
+![Test Case 6](output/tc06.png)
+
+### Test Case 7: Stop playback
+
+- **Input:** Action: Click `Stop`
+- **Expected Output:** `Status: Stopped`
+- **Actual Output:** `Status: Stopped`
+- **Status:** PASS
+
+![Test Case 7](output/tc07.png)
+
+### Test Case 8: Replay after Stop
+
+- **Input:** Action: Click `Play` after Stop
+- **Expected Output:** `Status: Playing`
+- **Actual Output:** `Status: Playing`
+- **Status:** PASS
+
+![Test Case 8](output/tc08.png)
+
+### Test Case 9: End-of-media completion at track end
+
+- **Input:** Wait for 3.0s audio track to finish
+- **Expected Output:** `Status: Completed`
+- **Actual Output:** `Status: Completed`
+- **Status:** PASS
+
+![Test Case 9](output/tc09.png)
+
+### Test Case 10: Launch without default relative audio file
+
+- **Input:** Launch from directory lacking `media/sample_tone.wav`
+- **Expected Output:** `Status: No file loaded`
+- **Actual Output:** `Status: No file loaded`
+- **Status:** PASS
+
+![Test Case 10](output/tc10.png)
 
 ## How to Run
 

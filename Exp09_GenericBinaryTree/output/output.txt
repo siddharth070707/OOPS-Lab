@@ -1,4 +1,4 @@
---- Integer Binary Tree ---
+--- Test Case 1: Built-in Integer Binary Tree (1..7) ---
 Input:
 1
 
@@ -15,9 +15,11 @@ Name: Veerla Nikhil Siddharth
 Reg no: 2117250020503
 -------------------
 
+Status: PASS
+
 ========================================
 
---- Custom String Binary Tree ---
+--- Test Case 2: Custom String Binary Tree (A B C D E null F) ---
 Input:
 2
 A B C D E null F
@@ -35,9 +37,77 @@ Name: Veerla Nikhil Siddharth
 Reg no: 2117250020503
 -------------------
 
+Status: PASS
+
 ========================================
 
---- Single Node Edge Case ---
+--- Test Case 3: Complete String Tree (P Q R S T U V) ---
+Input:
+2
+P Q R S T U V
+
+Output:
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Preorder   : P Q S T R U V 
+Inorder    : S Q T P U R V 
+Postorder  : S T Q U V R P 
+Level Order: P Q R S T U V 
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+
+Status: PASS
+
+========================================
+
+--- Test Case 4: Left-skewed tree (10 20 null 30) ---
+Input:
+2
+10 20 null 30
+
+Output:
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Preorder   : 10 20 30 
+Inorder    : 30 20 10 
+Postorder  : 30 20 10 
+Level Order: 10 20 30 
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+
+Status: PASS
+
+========================================
+
+--- Test Case 5: Right-skewed tree (10 null 20 null 30) ---
+Input:
+2
+10 null 20 null 30
+
+Output:
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Preorder   : 10 20 30 
+Inorder    : 10 20 30 
+Postorder  : 30 20 10 
+Level Order: 10 20 30 
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+
+Status: PASS
+
+========================================
+
+--- Test Case 6: Single-node boundary (Root) ---
 Input:
 2
 Root
@@ -55,9 +125,48 @@ Name: Veerla Nikhil Siddharth
 Reg no: 2117250020503
 -------------------
 
+Status: PASS
+
 ========================================
 
---- Empty Tree Edge Case ---
+--- Test Case 7: Explicit null root string (null) ---
+Input:
+2
+null
+
+Output:
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Tree is empty
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+
+Status: PASS
+
+========================================
+
+--- Test Case 8: Blank custom tree input boundary ---
+Input:
+2
+
+Output:
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Tree is empty
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+
+Status: PASS
+
+========================================
+
+--- Test Case 9: Empty Integer tree option (3) ---
 Input:
 3
 
@@ -71,9 +180,11 @@ Name: Veerla Nikhil Siddharth
 Reg no: 2117250020503
 -------------------
 
+Status: PASS
+
 ========================================
 
---- Invalid Choice ---
+--- Test Case 10: Invalid menu choice (9) ---
 Input:
 9
 
@@ -86,3 +197,5 @@ Enter choice: Invalid choice
 Name: Veerla Nikhil Siddharth
 Reg no: 2117250020503
 -------------------
+
+Status: PASS

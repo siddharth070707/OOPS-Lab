@@ -95,14 +95,31 @@ public class exp_two {
 
 ## Output
 
-### Output 1 (Prime Number)
+### Test Case 1: Smallest prime number (2)
 
+- **Input:** `1 | 2`
+- **Expected Output:** 2 is Prime
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-1
-7
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: 2 is Prime
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+```
 
-Output:
+### Test Case 2: Typical odd prime (7)
+
+- **Input:** `1 | 7`
+- **Expected Output:** 7 is Prime
+- **Status:** PASS
+
+**Actual Output:**
+```text
 1. Check Prime
 2. Range of Prime Numbers
 Enter your choice: Enter a number: 7 is Prime
@@ -112,14 +129,14 @@ Register number: 2117250020503
 ============================
 ```
 
-### Output 2 (Composite Number)
+### Test Case 3: Composite number (4)
 
+- **Input:** `1 | 4`
+- **Expected Output:** 4 is Not Prime
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-1
-4
-
-Output:
 1. Check Prime
 2. Range of Prime Numbers
 Enter your choice: Enter a number: 4 is Not Prime
@@ -129,14 +146,14 @@ Register number: 2117250020503
 ============================
 ```
 
-### Output 3 (Edge Case (1))
+### Test Case 4: Boundary input (1)
 
+- **Input:** `1 | 1`
+- **Expected Output:** 1 is Not Prime
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-1
-1
-
-Output:
 1. Check Prime
 2. Range of Prime Numbers
 Enter your choice: Enter a number: 1 is Not Prime
@@ -146,14 +163,65 @@ Register number: 2117250020503
 ============================
 ```
 
-### Output 4 (Range of Primes)
+### Test Case 5: Boundary input (0)
 
+- **Input:** `1 | 0`
+- **Expected Output:** 0 is Not Prime
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-2
-10 30
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: 0 is Not Prime
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+```
 
-Output:
+### Test Case 6: Negative number (-7)
+
+- **Input:** `1 | -7`
+- **Expected Output:** -7 is Not Prime
+- **Status:** PASS
+
+**Actual Output:**
+```text
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: -7 is Not Prime
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+```
+
+### Test Case 7: Invalid non-numeric input (abc)
+
+- **Input:** `1 | abc`
+- **Expected Output:** Invalid input
+- **Status:** PASS
+
+**Actual Output:**
+```text
+1. Check Prime
+2. Range of Prime Numbers
+Enter your choice: Enter a number: Invalid input
+============================
+Name: Veerla Nikhil Siddharth
+Register number: 2117250020503
+============================
+```
+
+### Test Case 8: Range of prime numbers (10 to 30)
+
+- **Input:** `2 | 10 30`
+- **Expected Output:** Prime numbers: 11, 13, 17, 19, 23, 29
+- **Status:** PASS
+
+**Actual Output:**
+```text
 1. Check Prime
 2. Range of Prime Numbers
 Enter your choice: Enter start and end: Prime numbers:
@@ -169,30 +237,31 @@ Register number: 2117250020503
 ============================
 ```
 
-### Output 5 (Invalid Non-Numeric Input)
+### Test Case 9: Inverted range boundary (20 to 10)
 
+- **Input:** `2 | 20 10`
+- **Expected Output:** Prints Prime numbers: header with no primes
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-1
-abc
-
-Output:
 1. Check Prime
 2. Range of Prime Numbers
-Enter your choice: Enter a number: Invalid input
+Enter your choice: Enter start and end: Prime numbers:
 ============================
 Name: Veerla Nikhil Siddharth
 Register number: 2117250020503
 ============================
 ```
 
-### Output 6 (Invalid Menu Choice)
+### Test Case 10: Invalid menu choice (9)
 
+- **Input:** `9`
+- **Expected Output:** Invalid choice
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-9
-
-Output:
 1. Check Prime
 2. Range of Prime Numbers
 Enter your choice: Invalid choice

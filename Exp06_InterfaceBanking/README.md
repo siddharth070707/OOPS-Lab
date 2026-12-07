@@ -96,44 +96,203 @@ public class main_6 {
 
 ## Output
 
-### Output 1 (Normal and Invalid Banking Operations)
+### Test Case 1: Check initial balance and exit
 
+- **Input:** `1000 | 3 | 4`
+- **Expected Output:** Balance = 1000
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-1000
-1
-500
-1
--100
-2
-300
-2
-5000
-2
-0
-3
-9
-4
+Enter initial balance: 
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Balance = 1000
 
-Output:
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Exiting
+==============================
+NAME: VEERLA NIKHIL SIDDHARTH
+REG NO: 2117250020503
+==============================
+```
+
+### Test Case 2: Zero initial balance boundary
+
+- **Input:** `0 | 3 | 4`
+- **Expected Output:** Balance = 0
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter initial balance: 
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Balance = 0
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Exiting
+==============================
+NAME: VEERLA NIKHIL SIDDHARTH
+REG NO: 2117250020503
+==============================
+```
+
+### Test Case 3: Valid deposit transaction
+
+- **Input:** `1000 | 1 | 500 | 4`
+- **Expected Output:** Deposit successful, Balance = 1500
+- **Status:** PASS
+
+**Actual Output:**
+```text
 Enter initial balance: 
 1.Deposit 2.Withdraw 3.Balance 4.Exit
 Enter choice: Enter amount: Deposit successful, Balance = 1500
 
 1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Exiting
+==============================
+NAME: VEERLA NIKHIL SIDDHARTH
+REG NO: 2117250020503
+==============================
+```
+
+### Test Case 4: Decimal deposit and withdrawal
+
+- **Input:** `100.50 | 1 | 25.25 | 2 | 50.75 | 4`
+- **Expected Output:** Deposit to 125.75, withdraw to 75
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter initial balance: 
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Enter amount: Deposit successful, Balance = 125.75
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Enter amount: Withdrawal successful, Balance = 75
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Exiting
+==============================
+NAME: VEERLA NIKHIL SIDDHARTH
+REG NO: 2117250020503
+==============================
+```
+
+### Test Case 5: Invalid negative deposit
+
+- **Input:** `1000 | 1 | -100 | 4`
+- **Expected Output:** Invalid deposit amount
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter initial balance: 
+1.Deposit 2.Withdraw 3.Balance 4.Exit
 Enter choice: Enter amount: Invalid deposit amount
 
 1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Enter amount: Withdrawal successful, Balance = 1200
+Enter choice: Exiting
+==============================
+NAME: VEERLA NIKHIL SIDDHARTH
+REG NO: 2117250020503
+==============================
+```
 
+### Test Case 6: Invalid zero deposit boundary
+
+- **Input:** `1000 | 1 | 0 | 4`
+- **Expected Output:** Invalid deposit amount
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter initial balance: 
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Enter amount: Invalid deposit amount
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Exiting
+==============================
+NAME: VEERLA NIKHIL SIDDHARTH
+REG NO: 2117250020503
+==============================
+```
+
+### Test Case 7: Valid partial withdrawal
+
+- **Input:** `1000 | 2 | 400 | 4`
+- **Expected Output:** Withdrawal successful, Balance = 600
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter initial balance: 
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Enter amount: Withdrawal successful, Balance = 600
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Exiting
+==============================
+NAME: VEERLA NIKHIL SIDDHARTH
+REG NO: 2117250020503
+==============================
+```
+
+### Test Case 8: Exact full-balance withdrawal boundary
+
+- **Input:** `500 | 2 | 500 | 3 | 4`
+- **Expected Output:** Withdrawal successful, Balance = 0
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter initial balance: 
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Enter amount: Withdrawal successful, Balance = 0
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Balance = 0
+
+1.Deposit 2.Withdraw 3.Balance 4.Exit
+Enter choice: Exiting
+==============================
+NAME: VEERLA NIKHIL SIDDHARTH
+REG NO: 2117250020503
+==============================
+```
+
+### Test Case 9: Overdraft withdrawal rejection
+
+- **Input:** `500 | 2 | 800 | 4`
+- **Expected Output:** Insufficient balance
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter initial balance: 
 1.Deposit 2.Withdraw 3.Balance 4.Exit
 Enter choice: Enter amount: Insufficient balance
 
 1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Enter amount: Invalid withdrawal amount
+Enter choice: Exiting
+==============================
+NAME: VEERLA NIKHIL SIDDHARTH
+REG NO: 2117250020503
+==============================
+```
 
+### Test Case 10: Negative withdrawal and invalid menu choice
+
+- **Input:** `500 | 2 | -50 | 9 | 4`
+- **Expected Output:** Invalid withdrawal amount and Invalid choice
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Enter initial balance: 
 1.Deposit 2.Withdraw 3.Balance 4.Exit
-Enter choice: Balance = 1200
+Enter choice: Enter amount: Invalid withdrawal amount
 
 1.Deposit 2.Withdraw 3.Balance 4.Exit
 Enter choice: Invalid choice

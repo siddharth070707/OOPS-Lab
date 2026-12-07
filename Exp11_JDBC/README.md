@@ -95,13 +95,14 @@ public class mainprg11 {
 
 ## Output
 
-### Output 1 (Valid Database Connection & Query)
+### Test Case 1: Valid connection and SELECT * FROM students via env vars
 
+- **Input:** `DB_URL=jdbc:mysql://localhost:3306/college, DB_USER=oops_reader, DB_PASSWORD=***`
+- **Expected Output:** Database successfully connected + 3 student records (101, 102, 103)
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Command:
-set -a && . ./.env && set +a && mvn -q compile exec:java
-
-Output:
 Database successfully connected
 Name: Veerla Nikhil Siddharth
 ID: 101
@@ -118,14 +119,174 @@ Veerla Nikhil Siddharth
 ***********************
 ```
 
-### Output 2 (Invalid Database Error Case)
+### Test Case 2: Interactive Scanner input fallback when env vars unset
 
+- **Input:** `stdin: jdbc:mysql://localhost:3306/college | oops_reader | ***`
+- **Expected Output:** Prompts for URL/Username/Password, connects, prints 3 records
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Command:
-DB_URL="jdbc:mysql://localhost:3306/nonexistent_db" mvn -q exec:java
+Enter Database URL: Enter Username: Enter Password: 
+Database successfully connected
+Name: Veerla Nikhil Siddharth
+ID: 101
+Dep: CSE
+Name: Aarav Sharma
+ID: 102
+Dep: ECE
+Name: Priya Nair
+ID: 103
+Dep: IT
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+```
 
-Output:
+### Test Case 3: Whitespace-padded DB_URL boundary
+
+- **Input:** `DB_URL="  jdbc:mysql://localhost:3306/college  ", DB_USER=oops_reader, DB_PASSWORD=***`
+- **Expected Output:** Trims URL and retrieves 3 student records
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Database successfully connected
+Name: Veerla Nikhil Siddharth
+ID: 101
+Dep: CSE
+Name: Aarav Sharma
+ID: 102
+Dep: ECE
+Name: Priya Nair
+ID: 103
+Dep: IT
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+```
+
+### Test Case 4: Whitespace-padded DB_USER boundary
+
+- **Input:** `DB_URL=jdbc:mysql://localhost:3306/college, DB_USER="  oops_reader  ", DB_PASSWORD=***`
+- **Expected Output:** Trims username and retrieves 3 student records
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Database successfully connected
+Name: Veerla Nikhil Siddharth
+ID: 101
+Dep: CSE
+Name: Aarav Sharma
+ID: 102
+Dep: ECE
+Name: Priya Nair
+ID: 103
+Dep: IT
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+```
+
+### Test Case 5: JDBC URL with connection options
+
+- **Input:** `DB_URL=jdbc:mysql://localhost:3306/college?useSSL=false&allowPublicKeyRetrieval=true, DB_USER=oops_reader, DB_PASSWORD=***`
+- **Expected Output:** Connects with JDBC query parameters and retrieves 3 records
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Database successfully connected
+Name: Veerla Nikhil Siddharth
+ID: 101
+Dep: CSE
+Name: Aarav Sharma
+ID: 102
+Dep: ECE
+Name: Priya Nair
+ID: 103
+Dep: IT
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+```
+
+### Test Case 6: Unauthorized or nonexistent database
+
+- **Input:** `DB_URL=jdbc:mysql://localhost:3306/nonexistent_db, DB_USER=oops_reader, DB_PASSWORD=***`
+- **Expected Output:** Handles Access denied SQLException cleanly
+- **Status:** PASS
+
+**Actual Output:**
+```text
 Invalid username.
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+```
+
+### Test Case 7: Invalid password for non-root user
+
+- **Input:** `DB_URL=jdbc:mysql://localhost:3306/college, DB_USER=oops_reader, DB_PASSWORD=***`
+- **Expected Output:** Handles Access denied exception (Invalid username.)
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Invalid username.
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+```
+
+### Test Case 8: Invalid password for root user
+
+- **Input:** `DB_URL=jdbc:mysql://localhost:3306/college, DB_USER=root, DB_PASSWORD=***`
+- **Expected Output:** Handles Access denied exception (Incorrect password.)
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Incorrect password.
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+```
+
+### Test Case 9: Unreachable MySQL server port (3399)
+
+- **Input:** `DB_URL=jdbc:mysql://localhost:3399/college, DB_USER=oops_reader, DB_PASSWORD=***`
+- **Expected Output:** Database connection failed: Communications link failure
+- **Status:** PASS
+
+**Actual Output:**
+```text
+Database connection failed: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+***********************
+Veerla Nikhil Siddharth
+2117250020503
+***********************
+```
+
+### Test Case 10: Missing JDBC driver on classpath
+
+- **Input:** `Classpath without mysql-connector-j.jar`
+- **Expected Output:** JDBC Driver not available.
+- **Status:** PASS
+
+**Actual Output:**
+```text
+JDBC Driver not available.
 ***********************
 Veerla Nikhil Siddharth
 2117250020503

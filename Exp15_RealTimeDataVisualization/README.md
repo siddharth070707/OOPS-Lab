@@ -64,9 +64,95 @@ public class Task1 {
 
 ## Output
 
-### Output 1 (Live CPU and Memory Chart)
+### Test Case 1: Initial launch state
 
-![Output 1 (Live CPU and Memory Chart)](output/gui_output.png)
+- **Input:** Launch application
+- **Expected Output:** `Status: Stopped (empty chart)`
+- **Actual Output:** `Status: Stopped`
+- **Status:** PASS
+
+![Test Case 1](output/tc01.png)
+
+### Test Case 2: Pause before Start edge case
+
+- **Input:** Action: Click `Pause` while stopped
+- **Expected Output:** `Status: Paused (no error)`
+- **Actual Output:** `Status: Paused`
+- **Status:** PASS
+
+![Test Case 2](output/tc02.png)
+
+### Test Case 3: Start live monitoring
+
+- **Input:** Action: Click `Start`
+- **Expected Output:** `Status: Running`
+- **Actual Output:** `Status: Running`
+- **Status:** PASS
+
+![Test Case 3](output/tc03.png)
+
+### Test Case 4: Live CPU and Memory sample plotted (2.6s)
+
+- **Input:** Wait 2.6s after Start
+- **Expected Output:** `Status: Running | CPU = <val>%, Memory = <val>%`
+- **Actual Output:** `Status: Running | CPU = 45.6%, Memory = 1.8%`
+- **Status:** PASS
+
+![Test Case 4](output/tc04.png)
+
+### Test Case 5: Multi-point real-time chart progression (4.8s)
+
+- **Input:** Wait additional 2.2s
+- **Expected Output:** `Status: Running | CPU = <val>%, Memory = <val>% (multiple points)`
+- **Actual Output:** `Status: Running | CPU = 42.2%, Memory = 2.5%`
+- **Status:** PASS
+
+![Test Case 5](output/tc05.png)
+
+### Test Case 6: Pause mid-monitoring preserving chart points
+
+- **Input:** Action: Click `Pause`
+- **Expected Output:** `Status: Paused`
+- **Actual Output:** `Status: Paused`
+- **Status:** PASS
+
+![Test Case 6](output/tc06.png)
+
+### Test Case 7: Resume monitoring after Pause
+
+- **Input:** Action: Click `Start` and wait 1.5s
+- **Expected Output:** `Status: Running | CPU = <val>%, Memory = <val>%`
+- **Actual Output:** `Status: Running | CPU = 26.1%, Memory = 3.2%`
+- **Status:** PASS
+
+![Test Case 7](output/tc07.png)
+
+### Test Case 8: Stop monitoring and clear chart series
+
+- **Input:** Action: Click `Stop`
+- **Expected Output:** `Status: Stopped (series cleared)`
+- **Actual Output:** `Status: Stopped`
+- **Status:** PASS
+
+![Test Case 8](output/tc08.png)
+
+### Test Case 9: Restart fresh series after Stop
+
+- **Input:** Action: Click `Start` and wait 2.5s
+- **Expected Output:** `Status: Running | CPU = <val>%, Memory = <val>%`
+- **Actual Output:** `Status: Running | CPU = 17.8%, Memory = 1.0%`
+- **Status:** PASS
+
+![Test Case 9](output/tc09.png)
+
+### Test Case 10: Simulated metric retrieval failure (`fail = true`)
+
+- **Input:** Set `fail = true` -> Click `Start`
+- **Expected Output:** `Error: Unable to retrieve data.`
+- **Actual Output:** `Error: Unable to retrieve data.`
+- **Status:** PASS
+
+![Test Case 10](output/tc10.png)
 
 ## How to Run
 

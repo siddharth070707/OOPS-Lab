@@ -135,13 +135,14 @@ public class VeerlaNikhilSiddharth {
 
 ## Output
 
-### Output 1 (Integer Binary Tree)
+### Test Case 1: Built-in Integer Binary Tree (1..7)
 
+- **Input:** `1`
+- **Expected Output:** Preorder: 1 2 4 5 3 6 7; Inorder: 4 2 5 1 6 3 7; Postorder: 4 5 2 6 7 3 1; BFS: 1 2 3 4 5 6 7
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-1
-
-Output:
 1. Integer Binary Tree (1..7)
 2. Custom Level-Order String Tree (use 'null' for empty child)
 3. Empty Tree
@@ -155,14 +156,14 @@ Reg no: 2117250020503
 -------------------
 ```
 
-### Output 2 (Custom String Binary Tree)
+### Test Case 2: Custom String Binary Tree (A B C D E null F)
 
+- **Input:** `2 | A B C D E null F`
+- **Expected Output:** Preorder: A B D E C F; Inorder: D B E A C F; Postorder: D E B F C A; BFS: A B C D E F
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-2
-A B C D E null F
-
-Output:
 1. Integer Binary Tree (1..7)
 2. Custom Level-Order String Tree (use 'null' for empty child)
 3. Empty Tree
@@ -176,14 +177,77 @@ Reg no: 2117250020503
 -------------------
 ```
 
-### Output 3 (Single Node Edge Case)
+### Test Case 3: Complete String Tree (P Q R S T U V)
 
+- **Input:** `2 | P Q R S T U V`
+- **Expected Output:** All 4 traversals of 7-node String tree
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-2
-Root
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Preorder   : P Q S T R U V 
+Inorder    : S Q T P U R V 
+Postorder  : S T Q U V R P 
+Level Order: P Q R S T U V 
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+```
 
-Output:
+### Test Case 4: Left-skewed tree (10 20 null 30)
+
+- **Input:** `2 | 10 20 null 30`
+- **Expected Output:** Preorder: 10 20 30; Inorder: 30 20 10; Postorder: 30 20 10; BFS: 10 20 30
+- **Status:** PASS
+
+**Actual Output:**
+```text
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Preorder   : 10 20 30 
+Inorder    : 30 20 10 
+Postorder  : 30 20 10 
+Level Order: 10 20 30 
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+```
+
+### Test Case 5: Right-skewed tree (10 null 20 null 30)
+
+- **Input:** `2 | 10 null 20 null 30`
+- **Expected Output:** Preorder: 10 20 30; Inorder: 10 20 30; Postorder: 30 20 10; BFS: 10 20 30
+- **Status:** PASS
+
+**Actual Output:**
+```text
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Preorder   : 10 20 30 
+Inorder    : 10 20 30 
+Postorder  : 30 20 10 
+Level Order: 10 20 30 
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+```
+
+### Test Case 6: Single-node boundary (Root)
+
+- **Input:** `2 | Root`
+- **Expected Output:** All 4 traversals print Root
+- **Status:** PASS
+
+**Actual Output:**
+```text
 1. Integer Binary Tree (1..7)
 2. Custom Level-Order String Tree (use 'null' for empty child)
 3. Empty Tree
@@ -197,13 +261,50 @@ Reg no: 2117250020503
 -------------------
 ```
 
-### Output 4 (Empty Tree Edge Case)
+### Test Case 7: Explicit null root string (null)
 
+- **Input:** `2 | null`
+- **Expected Output:** Tree is empty
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-3
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Tree is empty
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+```
 
-Output:
+### Test Case 8: Blank custom tree input boundary
+
+- **Input:** `2`
+- **Expected Output:** Tree is empty
+- **Status:** PASS
+
+**Actual Output:**
+```text
+1. Integer Binary Tree (1..7)
+2. Custom Level-Order String Tree (use 'null' for empty child)
+3. Empty Tree
+Enter choice: Enter space-separated nodes: Tree is empty
+-------------------
+Name: Veerla Nikhil Siddharth
+Reg no: 2117250020503
+-------------------
+```
+
+### Test Case 9: Empty Integer tree option (3)
+
+- **Input:** `3`
+- **Expected Output:** Tree is empty
+- **Status:** PASS
+
+**Actual Output:**
+```text
 1. Integer Binary Tree (1..7)
 2. Custom Level-Order String Tree (use 'null' for empty child)
 3. Empty Tree
@@ -214,13 +315,14 @@ Reg no: 2117250020503
 -------------------
 ```
 
-### Output 5 (Invalid Choice)
+### Test Case 10: Invalid menu choice (9)
 
+- **Input:** `9`
+- **Expected Output:** Invalid choice
+- **Status:** PASS
+
+**Actual Output:**
 ```text
-Input:
-9
-
-Output:
 1. Integer Binary Tree (1..7)
 2. Custom Level-Order String Tree (use 'null' for empty child)
 3. Empty Tree
