@@ -1,10 +1,17 @@
 Command:
-DB_URL="jdbc:mysql://localhost:3306/college" DB_USER="root" DB_PASSWORD="***" mvn -q compile exec:java
+set -a && . ./.env && set +a && mvn -q compile exec:java
 
 Output:
-Database connection failed: Communications link failure
-
-The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+Database successfully connected
+Name: Veerla Nikhil Siddharth
+ID: 101
+Dep: CSE
+Name: Aarav Sharma
+ID: 102
+Dep: ECE
+Name: Priya Nair
+ID: 103
+Dep: IT
 ***********************
 Veerla Nikhil Siddharth
 2117250020503

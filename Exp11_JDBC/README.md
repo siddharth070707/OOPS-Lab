@@ -16,19 +16,28 @@ Loads `com.mysql.cj.jdbc.Driver` (configured via Maven `mysql-connector-j`), rea
 - Apache Maven 3.9+ (automatically downloads `com.mysql:mysql-connector-j`)
 - Running MySQL Server instance
 
-## Database Initialization
-Initialize the `college` database and `students` table before running:
-```bash
-mysql -u root -p < setup.sql
-```
+## Database Initialization & Least-Privilege User
+1. Initialize the `college` database and `students` table:
+   ```bash
+   sudo mysql < setup.sql
+   ```
+2. Create a dedicated least-privilege MySQL user (`SELECT` only on `college.students`):
+   ```bash
+   sudo mysql -e "CREATE USER IF NOT EXISTS 'oops_reader'@'localhost' IDENTIFIED BY '<YOUR_PASSWORD>'; GRANT SELECT ON college.students TO 'oops_reader'@'localhost'; FLUSH PRIVILEGES;"
+   ```
 
 ## Compilation and Execution
 
 ### Using Maven (Recommended)
+Create a local gitignored `.env` file inside `Exp11_JDBC/` (never commit credentials):
 ```bash
-export DB_URL="jdbc:mysql://localhost:3306/college"
-export DB_USER="root"
-export DB_PASSWORD="your_password"
+DB_URL=jdbc:mysql://localhost:3306/college
+DB_USER=oops_reader
+DB_PASSWORD=<YOUR_PASSWORD>
+```
+Load the environment variables and run with Maven:
+```bash
+set -a && . ./.env && set +a
 mvn compile exec:java
 ```
 If `DB_URL`, `DB_USER`, or `DB_PASSWORD` are not set in the environment, the program prompts for them interactively.
@@ -42,17 +51,21 @@ Saved in [`output/output.txt`](output/output.txt):
 
 ```text
 Command:
-DB_URL="jdbc:mysql://localhost:3306/college" DB_USER="root" DB_PASSWORD="***" mvn -q compile exec:java
+set -a && . ./.env && set +a && mvn -q compile exec:java
 
 Output:
-Database connection failed: Communications link failure
-
-The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+Database successfully connected
+Name: Veerla Nikhil Siddharth
+ID: 101
+Dep: CSE
+Name: Aarav Sharma
+ID: 102
+Dep: ECE
+Name: Priya Nair
+ID: 103
+Dep: IT
 ***********************
 Veerla Nikhil Siddharth
 2117250020503
 ***********************
 ```
-
-## Notes & Limitations
-> **Note:** Maven successfully resolved `mysql-connector-j` and loaded `com.mysql.cj.jdbc.Driver`, confirming driver configuration and environment variable support. Because no MySQL Server daemon is installed or running on the verification host (`localhost:3306`), live SQL row retrieval from `setup.sql` could not be executed in this environment and resulted in the captured `Communications link failure`.
